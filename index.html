@@ -1,0 +1,2081 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Signal · English for Artificial Intelligence</title>
+<meta name="description" content="An interactive, bilingual lesson that teaches English through Artificial Intelligence: vocabulary, reading, listening, speaking, writing and a crossword.">
+<meta name="author" content="Amr Al-Mukardi">
+<meta name="theme-color" content="#0E3B43">
+<link rel="canonical" href="https://signal-englishforai.vercel.app/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/icons/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/assets/icons/favicon-16x16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Signal">
+<meta property="og:title" content="Signal · English for Artificial Intelligence">
+<meta property="og:description" content="Learn English through AI: six interactive stages in English and Arabic.">
+<meta property="og:url" content="https://signal-englishforai.vercel.app/"><meta property="og:image" content="https://signal-englishforai.vercel.app/assets/og/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Signal: English for Artificial Intelligence">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Signal · English for Artificial Intelligence">
+<meta name="twitter:description" content="Learn English through AI: six interactive stages in English and Arabic."><meta name="twitter:image" content="https://signal-englishforai.vercel.app/assets/og/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Signal \u00b7 English for Artificial Intelligence", "url": "https://signal-englishforai.vercel.app/", "inLanguage": ["en", "ar"], "educationalLevel": "B1-B2", "learningResourceType": "Interactive lesson", "teaches": "English", "author": {"@type": "Person", "name": "Amr Al-Mukardi"}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet"><style>/* ===== Crossword v2 ===== */
+.xw{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:26px;align-items:start}
+.xw-bar{display:flex;align-items:center;gap:8px;padding:8px;margin-bottom:10px;border-radius:14px;background:var(--card-bg-2);border:1px solid var(--border)}
+.xw-bar p{flex:1;font-size:.86rem;line-height:1.5;min-height:3em}
+.xw-bar b{display:block;color:var(--primary);font-size:.72rem}
+.xw button{font-family:inherit;color:var(--text);touch-action:manipulation}
+.xw-ic{width:36px;height:40px;flex-shrink:0;border-radius:10px;background:var(--card-bg);border:1px solid var(--border-strong)!important}
+.xw-grid{display:grid;grid-template-columns:repeat(9,1fr);gap:3px;direction:ltr;max-width:440px;margin:auto}
+.xw-cell{position:relative;aspect-ratio:1;min-width:0;border-radius:6px;background:var(--card-bg);border:1.5px solid var(--border-strong)!important;font:700 clamp(.95rem,4.4vw,1.25rem) var(--font-display)!important}
+.xw-cell small{position:absolute;top:1px;left:3px;font:700 .52rem var(--font-main);color:var(--muted)}
+.xw-cell.word{background:rgba(81,72,216,.13);border-color:var(--primary-2)!important}
+.xw-cell.ok{background:rgba(19,134,94,.16);border-color:var(--success)!important;color:var(--success)}
+.xw-cell.bad{background:rgba(211,69,88,.13);border-color:var(--danger)!important;color:var(--danger)}
+.xw .xw-cell.cur{background:var(--primary);border-color:var(--primary)!important;color:#fff;box-shadow:0 0 0 3px rgba(81,72,216,.3)}
+.xw-cell.cur small{color:#fff}
+.xw-keys{direction:ltr;margin-top:12px;display:grid;gap:6px}
+.xw-keys div{display:flex;gap:4px;justify-content:center}
+.xw-keys button{flex:1;max-width:42px;min-width:0;height:44px;border-radius:8px;background:var(--card-bg-2);border:1px solid var(--border-strong);font-weight:600}
+.xw-keys button.wide{max-width:60px;flex:1.5}
+.xw-keys button:active{background:var(--primary);color:#fff}
+.xw-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.xw-tools button{flex:1;min-width:120px;justify-content:center;padding:10px}
+.xw-clues h4{margin:0 0 6px;color:var(--primary);font-size:.9rem}
+.xw-clues>div{margin-bottom:16px}
+.xw-clue{display:flex;gap:10px;width:100%;text-align:start;padding:9px 10px;border-radius:10px;background:none;border:1px solid transparent;font-size:.84rem;line-height:1.5}
+.xw-clue.on{background:rgba(81,72,216,.09);border-color:rgba(81,72,216,.3)}
+.xw-clue.ok{color:var(--success)}
+.xw-clue i{margin-inline-start:auto;font-style:normal;color:var(--muted);font-size:.72rem;white-space:nowrap}
+.xw-count{font-weight:700;font-size:.85rem;margin-bottom:8px}
+@media(max-width:860px){.xw{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){#crossword{padding-inline:10px}.xw-grid{gap:2px}}
+.scroll-line{position:fixed;top:0;left:0;height:3px;width:100%;z-index:200;background:#FF6B4A;transform-origin:left;transform:scaleX(0)}.to-top{position:fixed;inset-inline-end:14px;z-index:40;width:44px;height:44px;border-radius:14px;background:var(--primary);color:var(--bg);opacity:0;visibility:hidden}.to-top.show{opacity:1;visibility:visible}
+:root{--bg:#EEF5F2;--card-bg:#fff;--card-bg-2:#F4F9F7;--text:#102F35;--muted:#587278;--primary:#0F7577;--primary-2:#35A7A5;--secondary:#E4572E;--success:#157F52;--danger:#C93850;--border:#D8E7E2;--border-strong:#BFD6D0;--shadow-lg:0 18px 50px #0e3b4333;--font-display:'Bricolage Grotesque','IBM Plex Sans Arabic',sans-serif;--font-main:'Figtree','IBM Plex Sans Arabic',sans-serif;--tone:#0F8B8D}
+[data-theme=dark]{--bg:#081B20;--card-bg:#10292F;--card-bg-2:#16343B;--text:#E8F4F1;--muted:#9BB8BA;--primary:#45BFB8;--border:#21434A;--border-strong:#32585F;--success:#55D39A;--danger:#FF8093}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--text);font:16px/1.65 var(--font-main);padding-bottom:84px}
+button,textarea,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;touch-action:manipulation}:focus-visible{outline:3px solid #F5B82E;outline-offset:2px}
+h1,h2,h3{font-family:var(--font-display);line-height:1.25}.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:8px;padding:10px max(14px,calc(50% - 450px));background:var(--card-bg);border-bottom:1px solid var(--border)}
+.brand{display:flex;align-items:center;gap:8px;margin-inline-end:auto;font:800 1.1rem var(--font-display)}
+.xp-pill,.tool{display:flex;align-items:center;justify-content:center;gap:4px;height:38px;min-width:38px;border-radius:12px;background:var(--card-bg-2);font-weight:700;padding:0 8px}.xp-pill{color:#B7791F}.xp-pill.pulse{transform:scale(1.12)}
+main{max-width:900px;margin:auto;padding:16px}.view{display:none}.view.on{display:block;animation:in .25s}@keyframes in{from{opacity:0}}
+.hero{background:#0E3B43;color:#fff;border-radius:28px;padding:20px;text-align:center}.hero h1{font-size:clamp(2rem,8vw,3.4rem)}.hero p{color:#BFDAD8;margin:10px auto 18px;max-width:560px}
+#net{width:100%;max-height:220px}#net path{stroke:#7fd1c433;stroke-width:1.2;fill:none}#net .sig{stroke:#F5B82E;stroke-dasharray:6 14;animation:sig 2s linear infinite}@keyframes sig{to{stroke-dashoffset:-40}}
+.btn-primary,.next,.btn-ghost,.audio-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 20px;border-radius:14px;font-weight:700}
+.btn-primary{background:#FF6B4A;color:#2b0d05}.btn-ghost,.audio-btn{background:var(--card-bg);border:1.5px solid var(--border-strong)}.next{display:flex;width:100%;margin-top:22px;background:var(--primary);color:var(--bg)}.center-btn{text-align:center;margin-top:16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;margin:14px 0 24px}.stats b{display:block;font:800 1.5rem var(--font-display)}.stats span{color:var(--muted);font-size:.8rem}
+.stations{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin-top:12px}.station{display:flex;flex-direction:column;align-items:center;gap:6px;padding:18px 8px;border-radius:20px;background:var(--card-bg);border:1px solid var(--border)}.station small{color:var(--muted)}
+.ring{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:radial-gradient(var(--card-bg) 58%,#0000 60%),conic-gradient(var(--tone) calc(var(--p,0)*1%),var(--border) 0);color:var(--tone)}
+.stage{display:flex;gap:14px;align-items:flex-start;margin-bottom:14px}.stage p{color:var(--muted);font-size:.9rem}.badge{display:grid;place-items:center;width:52px;height:52px;flex-shrink:0;border-radius:16px;background:var(--tone);color:#fff}
+.progress-bar-wrap{height:8px;border-radius:9px;background:var(--border);overflow:hidden;margin-bottom:18px}.progress-bar{height:100%;background:var(--tone);transition:width .4s}
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-bottom:12px}.vocab-card{position:relative;display:grid;background:var(--card-bg);border:1px solid var(--border);border-radius:20px;min-height:220px}
+.vocab-card-inner{display:grid}.vocab-face{grid-area:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:44px 10px 14px;text-align:center}.vocab-face.back,.flipped .front{visibility:hidden}.flipped .back{visibility:visible;animation:in .3s}.flipped{border-color:var(--tone)}
+.art{width:96px;height:96px;padding:16px;border-radius:28px;fill:none;stroke:hsl(var(--h) 60% 28%);background:hsl(var(--h) 70% 90%);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.vocab-word{font:700 1rem var(--font-display)}.vocab-tap-hint,.vocab-example{font-size:.76rem;color:var(--muted)}.vocab-def{font-size:.84rem}.vocab-ar{color:var(--primary);font-weight:700}
+.vocab-speaker{position:absolute;z-index:2;top:8px;inset-inline-end:8px;width:36px;height:36px;border-radius:12px;background:var(--card-bg-2);display:grid;place-items:center}.speaking{background:#F5B82E!important;color:#222}
+.match-container,.passage-container,.question,.listening-item,.speak-card,.scramble-card,.free-write-card{background:var(--card-bg);border:1px solid var(--border);border-radius:20px;padding:16px;margin-bottom:14px}
+.match-board{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.match-col,.options{display:grid;gap:8px;align-content:start}
+.match-item,.option,.word-tile,.speed-btn{border:1.5px solid var(--border-strong);border-radius:12px;padding:10px 12px;background:var(--card-bg-2)}.match-item{font-size:.82rem;min-height:56px}.selected,.speed-btn.active,.word-tile.in-slot{border-color:var(--tone);box-shadow:0 0 0 2px var(--tone)}
+.matched,.option.correct,.hit{background:#1c9c6426!important;border-color:var(--success)!important;color:var(--success)}.option.wrong,.miss{background:#c9385022!important;border-color:var(--danger)!important;color:var(--danger)}.shake,.wrong-flash,.slot-area.wrong{animation:shake .4s}@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.match-footer,.listener,.speak-controls,.speak-actions,.write-actions,.scramble-header,.audio-controls-bar,.cert-actions,.cert-stats,.speed-ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}.speak-controls,.speak-actions,.cert-actions,.cert-stats{justify-content:center}.scramble-header{justify-content:space-between}
+.passage-text{direction:ltr;font-size:1.08rem;line-height:2}.passage-text p,.passage-title{margin-bottom:14px}.word-click{cursor:pointer;border-radius:4px}.word-click:hover,.word-click.active{background:#F5B82E55}
+.q-text{display:flex;gap:10px;font-weight:700;margin-bottom:12px}.q-num,.opt-letter{display:grid;place-items:center;width:26px;height:26px;flex-shrink:0;border-radius:8px;background:var(--border)}.option{display:flex;gap:10px;text-align:start;align-items:center}.correct-flash{border-color:var(--success)}
+.play-btn,.mic-btn{width:60px;height:60px;border-radius:50%;background:var(--tone);color:#fff;font-size:1.2rem;display:grid;place-items:center}.mic-btn.rec,.play-btn.playing{box-shadow:0 0 0 8px #FF6B4A55}
+.wave{display:flex;flex:1;gap:3px;height:36px;align-items:center;overflow:hidden}.wave i{width:4px;border-radius:4px;background:var(--tone);opacity:.4}.wave.active i{opacity:1;animation:wv .5s alternate infinite}@keyframes wv{to{transform:scaleY(.3)}}.speed-ctrl{width:100%;font-size:.8rem}
+.speak-target,.transcript-box{direction:ltr;text-align:center;padding:18px;border-radius:14px;background:var(--card-bg-2);margin-bottom:14px}.speak-target{font:700 1.3rem var(--font-display)}.speak-status{text-align:center;color:var(--muted)}
+.slot-area,.word-bank{display:flex;flex-wrap:wrap;gap:8px;direction:ltr;margin-bottom:14px}.slot-area{min-height:76px;border:2px dashed var(--border-strong);border-radius:14px;padding:10px}.slot-area.correct{border-color:var(--success)}
+textarea{width:100%;direction:ltr;padding:12px;border-radius:14px;border:1.5px solid var(--border-strong);background:var(--card-bg-2);margin-top:8px}.feedback{min-height:24px;font-weight:700}.feedback.ok{color:var(--success)}.feedback.no{color:var(--danger)}
+.word-popover{display:none;position:fixed!important;z-index:80;inset:auto 12px 84px!important;max-width:440px;margin:auto;padding:18px;border-radius:20px;background:var(--card-bg);box-shadow:var(--shadow-lg)}.word-popover.open{display:block}.wp-head{display:flex;gap:12px;align-items:center}.wp-close{position:absolute;top:10px;inset-inline-end:12px;width:36px;height:36px}.wp-speak{width:40px;height:40px;border-radius:12px;background:var(--card-bg-2)}.wp-word{font:800 1.4rem var(--font-display)}
+.modal{display:none;position:fixed;inset:0;z-index:100;background:#061519cc;place-items:center;padding:16px}.modal.open{display:grid}.cert{width:min(560px,100%);max-height:92vh;overflow:auto;background:var(--card-bg);border:6px double #B7791F;border-radius:20px;padding:24px;text-align:center}.cert-name{font:800 2rem var(--font-display)}.cert-stat{padding:8px 16px}.cert-stat b{display:block;font-size:1.4rem}
+.toast-wrap{position:fixed;top:66px;left:12px;right:12px;z-index:120;display:grid;justify-items:center;gap:8px;pointer-events:none}.toast{background:#0E3B43;color:#fff;padding:10px 18px;border-radius:14px}
+.confetti-container{position:fixed;inset:0;pointer-events:none;z-index:110;overflow:hidden}.confetti-piece{position:absolute;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(600deg)}}
+footer{text-align:center;margin-top:36px;padding:22px;border-top:1px solid var(--border);color:var(--muted);font-size:.82rem}footer b{display:block;color:var(--text);font:800 1.15rem var(--font-display)}
+.tabs{position:fixed;bottom:0;inset-inline:0;z-index:60;display:flex;justify-content:center;background:var(--card-bg);border-top:1px solid var(--border);padding:6px 2px calc(6px + env(safe-area-inset-bottom))}.tabs button{flex:1;max-width:100px;min-width:0;display:flex;flex-direction:column;align-items:center;font-size:.6rem;color:var(--muted);padding:4px 0;border-radius:12px}.tabs span{white-space:nowrap;overflow:hidden;max-width:100%;text-overflow:ellipsis}.tabs [aria-current=page]{color:var(--tone);background:var(--card-bg-2);font-weight:700}
+.to-top{bottom:92px!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{body>*:not(.modal){display:none}.cert-actions{display:none}}
+.vocab-grid{grid-template-columns:1fr;gap:14px}.vocab-card{min-height:150px}.vocab-face.front{flex-direction:row;justify-content:flex-start;flex-wrap:wrap;column-gap:16px;padding:22px 18px;text-align:start}.front .vocab-word{font-size:1.2rem;flex:1}.front .vocab-tap-hint{width:100%;text-align:center}.vocab-face.back{align-items:stretch;text-align:start;padding:52px 18px 18px;gap:6px}
+.lbl{display:block;font-size:.72rem;font-weight:700;color:var(--primary)}
+.btn-primary{box-shadow:0 5px 0 #b8432b;margin-bottom:5px}.btn-primary:active{transform:translateY(4px);box-shadow:0 1px 0 #b8432b}.btn-primary:disabled{opacity:.5;cursor:not-allowed}
+.btn-primary::after,.next::after{content:"→";font-size:1.3em;animation:nudge 1s ease-in-out infinite alternate}[dir=rtl] .btn-primary::after,[dir=rtl] .next::after{content:"←"}@keyframes nudge{to{translate:5px}}
+.passage-text .word-click,.passage-title .word-click{text-decoration:underline dotted var(--primary-2) 2px;text-underline-offset:5px;cursor:pointer}
+.word-popover{max-height:65vh;overflow:auto}.wp-row{padding:8px 0;border-top:1px solid var(--border)}.wp-row>span{display:block}
+.quiz-bar{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:8px 0}.scene{width:100%;max-height:240px;direction:ltr}.tip{color:var(--muted);font-size:.85rem;margin-bottom:8px}
+.name-field{margin:14px 0 6px;text-align:start}.name-field label{display:block;font-size:.8rem;font-weight:700;color:var(--primary);margin-bottom:4px}.name-field input{width:100%;padding:12px;border-radius:12px;border:2px solid var(--border-strong);background:var(--card-bg-2);text-align:center}.cert-name{overflow-wrap:anywhere}.cert-date{color:var(--muted);font-size:.85rem;margin:6px 0 14px}
+@media print{@page{size:landscape;margin:10mm}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}:root,[data-theme=dark]{--card-bg:#fff;--card-bg-2:#fff;--text:#102F35;--muted:#587278;--primary:#0F7577}body{background:#fff;padding:0}.modal.open{position:static;display:grid;background:none;padding:0}.cert{max-height:none;overflow:visible;width:100%;max-width:720px}.name-field,.cert-actions{display:none}}
+</style></head><body>
+<noscript><p style="padding:24px;text-align:center">Please enable JavaScript to use this lesson.</p></noscript>
+<div id="particles" hidden></div><div class="confetti-container" id="confettiContainer"></div><div class="scroll-line" id="scrollLine"></div>
+<header class="top"><button class="brand" onclick="go('hero')"><svg viewBox="0 0 32 32" width="32" height="32"><rect width="32" height="32" rx="9" fill="#0E3B43"/><path d="M8 23L16 8l8 15M11 18h10" stroke="#F5B82E" stroke-width="2.5" fill="none"/><circle cx="16" cy="8" r="3" fill="#FF6B4A"/></svg><span>Signal</span></button>
+<span class="xp-pill" id="xpPill"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 10-13h-7z"/></svg><b id="xpValue">0</b></span>
+<button class="tool" id="langBtn" aria-label="Language"></button><button class="tool" id="themeBtn" aria-label="Theme"></button><button class="tool" id="soundBtn" aria-label="Sound"></button></header>
+<main>
+<section class="view on" id="hero">
+<div class="hero"><svg class="scene" viewBox="0 0 360 220" role="img" aria-label="A robot learning English from a book">
+<circle cx="180" cy="112" r="98" fill="#155259"/><path d="M40 62h72a10 10 0 0110 10v22a10 10 0 01-10 10H96l-2 14-16-14H40a10 10 0 01-10-10V72a10 10 0 0110-10z" fill="#fff"/><text x="76" y="89" text-anchor="middle" font-size="18" font-weight="700" fill="#0E3B43">Hello!</text>
+<path d="M254 36h70a10 10 0 0110 10v22a10 10 0 01-10 10h-44l-16 13v-13h-10a10 10 0 01-10-10V46a10 10 0 0110-10z" fill="#F5B82E"/><text x="289" y="63" text-anchor="middle" font-size="17" font-weight="700" fill="#3a2800">مرحباً</text>
+<path d="M180 38v18" stroke="#7FD1C4" stroke-width="4"/><circle cx="180" cy="34" r="7" fill="#FF6B4A"/>
+<rect x="132" y="55" width="96" height="76" rx="30" fill="#E8F6F3"/><rect x="144" y="70" width="72" height="42" rx="20" fill="#0E3B43"/><path d="M156 92q8-12 16 0M188 92q8-12 16 0" stroke="#7FD1C4" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="130" cy="93" r="9" fill="#FF6B4A"/><circle cx="230" cy="93" r="9" fill="#FF6B4A"/>
+<rect x="146" y="134" width="68" height="44" rx="18" fill="#7FD1C4"/>
+<path d="M108 150q40-14 72 8 32-22 72-8v46q-40-12-72 8-32-20-72-8z" fill="#fff" stroke="#FF6B4A" stroke-width="5" stroke-linejoin="round"/><path d="M180 158v46M120 164q24-6 48 6M120 177q24-6 48 6M192 170q24-12 48-6M192 183q24-12 48-6" stroke="#9BB8BA" stroke-width="3" fill="none"/>
+<circle cx="112" cy="172" r="10" fill="#E8F6F3"/><circle cx="248" cy="172" r="10" fill="#E8F6F3"/>
+<g font-weight="700" text-anchor="middle"><rect x="36" y="142" width="44" height="34" rx="10" fill="#FF6B4A"/><text x="58" y="164" fill="#2b0d05">&lt;/&gt;</text><rect x="284" y="124" width="44" height="34" rx="10" fill="#7FD1C4"/><text x="306" y="146" fill="#0E3B43">Aa</text></g></svg>
+<h1 data-i18n="heroTitle"></h1><p data-i18n="heroDesc"></p>
+<button class="btn-primary" id="resume" data-i18n="startBtn"></button></div>
+<div class="stats"><div><b id="statXP">0</b><span data-i18n="statXP"></span></div><div><b id="statModules">0/6</b><span data-i18n="statModules"></span></div><div><b id="statPct">0%</b><span data-i18n="statProgress"></span></div></div>
+<h2 data-i18n="pathTitle"></h2><div class="stations"><button class="station" style="--tone:#0F8B8D" data-go="vocab" onclick="go('vocab')"><span class="ring"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/></svg></span><b data-i18n="vocabTitle"></b><small></small></button><button class="station" style="--tone:#3D6FD9" data-go="reading" onclick="go('reading')"><span class="ring"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/></svg></span><b data-i18n="readingTitle"></b><small></small></button><button class="station" style="--tone:#8A5CD1" data-go="listening" onclick="go('listening')"><span class="ring"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0116 0v2M4 14h4v6H6a2 2 0 01-2-2zM20 14h-4v6h2a2 2 0 002-2z"/></svg></span><b data-i18n="listeningTitle"></b><small></small></button><button class="station" style="--tone:#E4572E" data-go="speaking" onclick="go('speaking')"><span class="ring"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6a3 3 0 016 0v5a3 3 0 01-6 0zM5 11a7 7 0 0014 0M12 18v3"/></svg></span><b data-i18n="speakingTitle"></b><small></small></button><button class="station" style="--tone:#B7791F" data-go="writing" onclick="go('writing')"><span class="ring"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></svg></span><b data-i18n="writingTitle"></b><small></small></button><button class="station" style="--tone:#178A5B" data-go="crossword" onclick="go('crossword')"><span class="ring"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM9 3v18M15 3v18M3 9h18M3 15h18"/></svg></span><b data-i18n="crosswordTitle"></b><small></small></button></div>
+<button class="next" onclick="showCertificate()"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 100 12 6 6 0 000-12M8 14l-2 8 6-3 6 3-2-8"/></svg><span data-i18n="certBtn"></span></button></section>
+<section class="view" id="vocab" style="--tone:#0F8B8D">
+<header class="stage"><span class="badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/></svg></span><div><h1 data-i18n="vocabTitle"></h1><p data-i18n="vocabIntro"></p></div></header>
+<div class="progress-bar-wrap"><div class="progress-bar" id="vocabProgressBar"></div></div>
+    <div class="vocab-grid" id="vocabGrid"></div>
+    <div class="match-container" id="matchContainer" style="display:none;">
+      <h3 class="match-title" data-i18n="matchTitle">Match English ↔ Arabic</h3>
+      <div class="match-board">
+        <div class="match-col" id="matchLeft"></div>
+        <div class="match-col" id="matchRight"></div>
+      </div>
+      <div class="match-footer">
+        <span class="match-score"><span data-i18n="matched">Matched:</span> <b id="matchScore">0</b> / 8</span>
+        <button class="btn-ghost" onclick="startMatch()" style="padding:8px 16px;font-size:0.8rem;">↻ <span data-i18n="restart">Restart</span></button>
+      </div>
+    </div>
+    <div class="center-btn">
+      <button class="btn-primary" id="playMatchBtn" onclick="startMatch()"><span data-i18n="playMatch">Play Matching Game</span></button>
+    </div>
+  
+<button class="next" onclick="go('reading')" data-i18n="nextStage"></button></section>
+<section class="view" id="reading" style="--tone:#3D6FD9">
+<header class="stage"><span class="badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/></svg></span><div><h1 data-i18n="readingTitle"></h1><p data-i18n="readingIntro"></p></div></header>
+<div class="progress-bar-wrap"><div class="progress-bar" id="readingProgressBar"></div></div>
+
+    <p class="tip" data-i18n="tapWord">Tap any underlined word to explore it.</p><div class="audio-controls-bar">
+      <button class="audio-btn" onclick="readPassageAloud()" id="readAloudBtn"><svg class="ic" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 9q3 3 0 6M19 6q6 6 0 12"/></svg><span data-i18n="readAloud">Read Aloud</span></button>
+      <button class="audio-btn" onclick="stopSpeaking()">⏹ <span data-i18n="stopBtn">Stop</span></button>
+    </div>
+
+    <div class="passage-container">
+      <h3 class="passage-title"><span data-i18n="passageTitle">How AI Learns</span></h3>
+      <div class="passage-text" id="passageBody"></div>
+    </div>
+
+    <h3 class="questions-title" data-i18n="questionsTitle">Comprehension Questions</h3>
+    <div class="quiz-container" id="readingQuestions"></div>
+  
+<button class="next" onclick="go('listening')" data-i18n="nextStage"></button></section>
+<section class="view" id="listening" style="--tone:#8A5CD1">
+<header class="stage"><span class="badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0116 0v2M4 14h4v6H6a2 2 0 01-2-2zM20 14h-4v6h2a2 2 0 002-2z"/></svg></span><div><h1 data-i18n="listeningTitle"></h1><p data-i18n="listeningIntro"></p></div></header>
+<div class="progress-bar-wrap"><div class="progress-bar" id="listeningProgressBar"></div></div>
+    <div id="listeningItems"></div>
+  
+<button class="next" onclick="go('speaking')" data-i18n="nextStage"></button></section>
+<section class="view" id="speaking" style="--tone:#E4572E">
+<header class="stage"><span class="badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6a3 3 0 016 0v5a3 3 0 01-6 0zM5 11a7 7 0 0014 0M12 18v3"/></svg></span><div><h1 data-i18n="speakingTitle"></h1><p data-i18n="speakingIntro"></p></div></header>
+<div class="progress-bar-wrap"><div class="progress-bar" id="speakingProgressBar"></div></div>
+    <div class="speak-card">
+      <div class="speak-target" id="speakTarget">Artificial intelligence can learn patterns from data.</div>
+      <div class="speak-controls">
+        <button class="mic-btn" id="micBtn" onclick="toggleMic()" title="Record"></button>
+        <button class="btn-ghost" onclick="speakTarget()" style="padding:10px 18px;font-size:0.88rem;"><span data-i18n="listenBtn">Listen</span></button>
+      </div>
+      <div class="transcript-box" id="transcriptBox">
+        <span class="muted" data-i18n="transcriptPlaceholder">Your speech will appear here…</span>
+      </div>
+      <div class="speak-actions">
+        <button class="btn-ghost" onclick="skipSpeak()" style="padding:9px 18px;font-size:0.82rem;" data-i18n="markPracticed">✓ Mark as Practiced</button>
+        <button class="btn-ghost" onclick="nextSpeak()" style="padding:9px 18px;font-size:0.82rem;" data-i18n="nextSentence">Next →</button>
+      </div>
+      <div class="speak-status" id="speakStatus"></div>
+    </div>
+  
+<button class="next" onclick="go('writing')" data-i18n="nextStage"></button></section>
+<section class="view" id="writing" style="--tone:#B7791F">
+<header class="stage"><span class="badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></svg></span><div><h1 data-i18n="writingTitle"></h1><p data-i18n="writingIntro"></p></div></header>
+<div class="progress-bar-wrap"><div class="progress-bar" id="writingProgressBar"></div></div>
+
+    <div class="scramble-card">
+      <div class="scramble-header">
+        <h3 data-i18n="unscrambleTitle">Build the Sentence</h3>
+        <span class="write-counter" id="writeCounter">1 / 6</span>
+      </div>
+      <div class="slot-area" id="slotArea"></div>
+      <div class="word-bank" id="wordBank"></div>
+      <div class="write-actions">
+        <button class="btn-primary" onclick="checkWriting()" data-i18n="checkBtn">Check ✓</button>
+        <button class="btn-ghost" onclick="resetWriting()" data-i18n="resetBtn">↻ Reset</button>
+        <button class="btn-ghost" onclick="skipWriting()" data-i18n="skipBtn">Skip →</button>
+      </div>
+      <div class="feedback" id="writeFeedback"></div>
+    </div>
+
+    <div class="free-write-card">
+      <h3 data-i18n="freeWriteTitle">Free Writing</h3>
+      <p data-i18n="freeWriteDesc">Write one or two sentences about AI. Use at least six words and include AI, data, or model.</p>
+      <textarea id="freeWrite" rows="10" placeholder="Type your sentence here…" data-i18n-ph="freeWritePlaceholder" oninput="checkFreeWrite()"></textarea>
+      <div class="feedback" id="freeWriteFeedback"></div>
+    </div>
+  
+<button class="next" onclick="go('crossword')" data-i18n="nextStage"></button></section>
+<section class="view" id="crossword" style="--tone:#178A5B">
+<header class="stage"><span class="badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM9 3v18M15 3v18M3 9h18M3 15h18"/></svg></span><div><h1 data-i18n="crosswordTitle"></h1><p data-i18n="crosswordIntro"></p></div></header>
+<div class="progress-bar-wrap"><div class="progress-bar" id="crosswordProgressBar"></div></div>
+    <div class="xw">
+      <div id="xwBoard">
+        <div class="xw-bar">
+          <button class="xw-ic" id="xwPrev" aria-label="Previous clue">‹</button>
+          <p id="xwActive" aria-live="polite"></p>
+          <button class="xw-ic" id="xwSay" aria-label="Listen to clue"><svg class="ic" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 9q3 3 0 6M19 6q6 6 0 12"/></svg></button>
+          <button class="xw-ic" id="xwNext" aria-label="Next clue">›</button>
+        </div>
+        <div class="xw-grid" id="cwGrid" dir="ltr"></div>
+        <div class="xw-keys" id="xwKeys"></div>
+        <div class="xw-tools">
+          <button class="btn-ghost" onclick="hintLetter()" data-i18n="cwHint"></button>
+          <button class="btn-ghost" onclick="checkCrossword()" data-i18n="cwCheck"></button>
+          <button class="btn-ghost" id="xwReveal" onclick="revealCrossword()" data-i18n="cwReveal"></button>
+          <button class="btn-ghost" onclick="resetCrossword()" data-i18n="cwReset"></button>
+        </div>
+        <div class="feedback" id="cwFeedback" role="status"></div>
+      </div>
+      <div><div class="xw-count" id="xwCount"></div><div class="xw-clues" id="cwClues"></div></div>
+    </div>
+  
+<button class="next" onclick="go('hero')" data-i18n="backHome"></button></section>
+
+<footer><span data-i18n="designerRole"></span><b>AMR AL-MUKARDI</b><span lang="ar">عمرو المكردي</span></footer>
+</main>
+<nav class="tabs"><button data-tab="hero" onclick="go('hero')" style="--tone:#0F8B8D"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg><span data-i18n="navHome"></span></button><button data-tab="vocab" onclick="go('vocab')" style="--tone:#0F8B8D"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/></svg><span data-i18n="vocabTitle"></span></button><button data-tab="reading" onclick="go('reading')" style="--tone:#3D6FD9"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/></svg><span data-i18n="readingTitle"></span></button><button data-tab="listening" onclick="go('listening')" style="--tone:#8A5CD1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0116 0v2M4 14h4v6H6a2 2 0 01-2-2zM20 14h-4v6h2a2 2 0 002-2z"/></svg><span data-i18n="listeningTitle"></span></button><button data-tab="speaking" onclick="go('speaking')" style="--tone:#E4572E"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6a3 3 0 016 0v5a3 3 0 01-6 0zM5 11a7 7 0 0014 0M12 18v3"/></svg><span data-i18n="speakingTitle"></span></button><button data-tab="writing" onclick="go('writing')" style="--tone:#B7791F"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></svg><span data-i18n="writingTitle"></span></button><button data-tab="crossword" onclick="go('crossword')" style="--tone:#178A5B"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM9 3v18M15 3v18M3 9h18M3 15h18"/></svg><span data-i18n="tabPuzzle"></span></button></nav><button class="to-top" id="toTop" aria-label="Top">↑</button>
+<!-- WORD POPOVER -->
+<div class="word-popover" id="wordPopover">
+  <button class="wp-close" onclick="closeWordPopover()">✕</button>
+  <div class="wp-head">
+    <div>
+      <div class="wp-word" id="wpWord"></div>
+      <div class="wp-pos" id="wpPos"></div>
+    </div>
+    <button class="wp-speak" onclick="replayWord()"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4zM16 9q3 3 0 6M19 6q6 6 0 12"/></svg></button>
+  </div>
+  <div class="wp-def" id="wpDef"></div>
+  <div class="wp-def-ar" id="wpDefAr"></div>
+  <div class="wp-ex" id="wpEx"></div>
+</div>
+
+<!-- CERTIFICATE MODAL -->
+<div class="modal" id="certModal">
+  <div class="cert">
+    <div class="cert-seal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 100 12 6 6 0 000-12M8 14l-2 8 6-3 6 3-2-8"/></svg></div>
+    <h3 data-i18n="certHeading">Certificate of Achievement</h3>
+    <div class="name-field"><label for="nameInput">Your name · اكتب اسمك</label><input id="nameInput" maxlength="40" dir="auto" autocomplete="name" placeholder="e.g. Sara Ahmed"></div>
+    <div class="cert-name" id="certName" dir="auto"></div>
+    <div class="cert-sub">
+      <span data-i18n="certCompleted">has successfully completed</span><br>
+      <b data-i18n="certCourse">English for Artificial Intelligence (AI)</b>
+    </div>
+    <div class="cert-stats">
+      <div class="cert-stat"><b id="certXP">0</b><span data-i18n="certXP">XP</span></div>
+      <div class="cert-stat"><b id="certModules">0/6</b><span data-i18n="certModules">Modules</span></div>
+      <div class="cert-stat"><b id="certPct">0%</b><span data-i18n="certAccuracy">Accuracy</span></div>
+    </div>
+    <p class="cert-date" id="certDate"></p>
+    <div class="cert-actions">
+      <button class="btn-primary" id="printBtn" onclick="window.print()" data-i18n="certPrint">Print</button>
+      <button class="btn-ghost" onclick="closeCertificate()" data-i18n="certClose">Close</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite" aria-atomic="true"></div>
+
+<div class="scroll-line" id="scrollLine"></div>
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<script>const ART=['M20 12a10 10 0 00-6 18 8 8 0 0010 9V12zM28 12a10 10 0 016 18 8 8 0 01-10 9M30 22h-6M18 26h6', 'M8 8v32h32M13 32l8-9 6 5 11-15M31 13h7v7', 'M10 12L24 24 10 36M38 12L24 24l14 12M10 12h28M10 36h28M24 24V6', 'M10 12c0-8 28-8 28 0s-28 8-28 0v24c0 8 28 8 28 0V12M10 24c0 8 28 8 28 0', 'M14 14h20v20H14zM19 6v8M29 6v8M19 34v8M29 34v8M6 19h8M6 29h8M34 19h8M34 29h8', 'M18 6h12v9H18zM24 15v7M24 22l10 8-10 8-10-8zM24 38v6', 'M6 10h36v24H22l-10 8v-8H6zM14 19l5 4-5 4M24 27h9', 'M22 6l4 13 13 4-13 4-4 13-4-13-13-4 13-4zM38 32v10M33 37h10', 'M6 8h26v18H18l-7 6v-6H6zM22 32h9l8 7v-7h3V18h-6', 'M24 8a14 14 0 100 24 14 14 0 000-24M18 36h12l4 7H14zM19 18q4-6 9-3', 'M24 6v36M10 12h28M10 12L4 26h12zM38 12l-6 14h12zM16 42h16', 'M16 18a8 8 0 1116 0c0 6-8 6-8 13M24 39v1M6 8l5 4M42 8l-5 4'];
+const P={'book': 'M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13', 'page': 'M6 3h9l4 4v14H6zM9 11h7M9 15h7', 'ear': 'M4 14v-2a8 8 0 0116 0v2M4 14h4v6H6a2 2 0 01-2-2zM20 14h-4v6h2a2 2 0 002-2z', 'mic': 'M9 6a3 3 0 016 0v5a3 3 0 01-6 0zM5 11a7 7 0 0014 0M12 18v3', 'pen': 'M4 20l1-5L16 4l4 4L9 19zM14 6l4 4', 'grid': 'M3 3h18v18H3zM9 3v18M15 3v18M3 9h18M3 15h18', 'home': 'M3 11l9-8 9 8M5 10v10h14V10', 'sound': 'M4 9h4l5-4v14l-5-4H4zM16 9q3 3 0 6M19 6q6 6 0 12', 'mute': 'M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6', 'sun': 'M12 8a4 4 0 100 8 4 4 0 000-8M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1 1M18 18l1 1M19 5l-1 1M6 18l-1 1', 'moon': 'M20 14A8 8 0 0110 4a8 8 0 1010 10', 'bolt': 'M13 2L4 14h7l-1 8 10-13h-7z', 'award': 'M12 3a6 6 0 100 12 6 6 0 000-12M8 14l-2 8 6-3 6 3-2-8'};
+const IC=n=>`<svg class="ic" viewBox="0 0 24 24"><path d="${P[n]}"/></svg>`;
+function go(id){location.hash=id==='hero'?'':id;route();}
+function route(){
+  const id=document.getElementById(location.hash.slice(1))?.classList.contains('view')?location.hash.slice(1):'hero';
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===id));
+  document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-current',b.dataset.tab===id?'page':'false'));
+  if('speechSynthesis' in window) speechSynthesis.cancel();
+  closeWordPopover(); scrollTo(0,0);
+}
+function paintHome(){
+  document.querySelectorAll('[data-go]').forEach(b=>{
+    const k=b.dataset.go,n=Math.min(moduleScore(k),MODULE_TOTALS[k]);
+    b.style.setProperty('--p',n/MODULE_TOTALS[k]*100);
+    b.querySelector('small').textContent=`${n} / ${MODULE_TOTALS[k]}`;
+  });
+}
+addEventListener('hashchange',route);
+document.addEventListener('DOMContentLoaded',()=>{
+  const L=[3,5,5,2],pt=(l,i)=>[35+l*96,95+(i-(L[l]-1)/2)*36];
+  let e='',n='';
+  L.forEach((c,l)=>{for(let i=0;i<c;i++){const[x,y]=pt(l,i);
+    if(l<3)for(let j=0;j<L[l+1];j++){const[a,b]=pt(l+1,j);e+=`<path d="M${x} ${y}L${a} ${b}" class="${(i+j)%4?'':'sig'}"/>`;}
+    n+=`<circle cx="${x}" cy="${y}" r="${l===3?13:9}" fill="${['#F5B82E','#7FD1C4','#7FD1C4','#FF6B4A'][l]}"/>`;}});
+  
+  $('#resume').onclick=()=>go(MODULE_KEYS.find(k=>!isModuleDone(k))||'crossword');
+  route();
+});
+
+/* ============================================================
+   UTILITIES
+   ============================================================ */
+const $  = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const storage = {
+  get(key) { try { return window.localStorage.getItem(key); } catch (_) { return null; } },
+  set(key, value) { try { window.localStorage.setItem(key, value); } catch (_) {} }
+};
+
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+function normalize(s) {
+  return s.toLowerCase().replace(/[^a-z0-9\s']/g, '').replace(/\s+/g, ' ').trim();
+}
+function toast(msg, type = '') {
+  const el = document.createElement('div');
+  el.className = 'toast ' + type;
+  el.textContent = msg;
+  $('#toastWrap').appendChild(el);
+  setTimeout(() => {
+    el.style.transition = 'opacity .35s, transform .35s';
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(14px)';
+    setTimeout(() => el.remove(), 380);
+  }, 2400);
+}
+function confetti(count = 80) {
+  const colors = ['#ff6b6b','#feca57','#2a9d8f','#6c2bd9','#ff8c42','#00c853','#ff4081','#40c4ff','#ffd700'];
+  const container = $('#confettiContainer');
+  for (let i = 0; i < count; i++) {
+    const p = document.createElement('div');
+    p.className = 'confetti-piece';
+    p.style.left = Math.random() * 100 + '%';
+    p.style.top = -(Math.random() * 80 + 20) + 'px';
+    const s = Math.random() * 10 + 5;
+    p.style.width = s + 'px';
+    p.style.height = s + 'px';
+    p.style.background = colors[Math.floor(Math.random() * colors.length)];
+    p.style.animationDuration = (Math.random() * 3 + 2.5) + 's';
+    p.style.animationDelay = Math.random() * 0.8 + 's';
+    p.style.borderRadius = Math.random() > 0.5 ? '50%' : '3px';
+    container.appendChild(p);
+    setTimeout(() => p.remove(), 4500);
+  }
+}
+function createRipple(e) {
+  const btn = e.target.closest('button, .nav-link, .audio-btn, .word-tile, .match-item, .option, .clue-item, .vocab-card');
+  if (!btn) return;
+  const rect = btn.getBoundingClientRect();
+  const size = Math.max(rect.width, rect.height);
+  const ripple = document.createElement('span');
+  ripple.className = 'ripple';
+  ripple.style.width = ripple.style.height = size + 'px';
+  ripple.style.left = (e.clientX - rect.left - size / 2) + 'px';
+  ripple.style.top = (e.clientY - rect.top - size / 2) + 'px';
+  btn.style.position = 'relative';
+  btn.style.overflow = 'hidden';
+  btn.appendChild(ripple);
+  setTimeout(() => ripple.remove(), 600);
+}
+
+/* ============================================================
+   STATE
+   ============================================================ */
+const state = {
+  lang: 'en',
+  theme: 'light',
+  sound: true,
+  xp: 0,
+  readingAnswers: {},   // qIndex -> { selected, correct }
+  listeningAnswers: {},
+  vocabMatched: new Set(),
+  speakingDone: new Set(),
+  writingDone: new Set(),
+  freeWriteDone: false,
+  cwLetters: {},        // "r,c" -> letter
+  cwSolved: false,
+  cwDone: new Set(),
+  cwRev: new Set(),
+};
+
+const MODULE_TOTALS = { vocab: 8, reading: 4, listening: 4, speaking: 4, writing: 6, crossword: 9 };
+const MODULE_KEYS = ['vocab','reading','listening','speaking','writing','crossword'];
+
+/* ============================================================
+   i18n
+   ============================================================ */
+const T = {
+  en: {
+    heroKicker: 'ENGLISH FOR THE AI ERA', heroTitle: 'Artificial Intelligence', heroTitleAccent: '— changing the way we think',
+    heroDuration: '45–60 minutes', heroLevel: 'B1–B2 · Intermediate', heroFormat: '5 language skills + challenge',
+    visualCaption: 'From data to intelligent predictions', pathEyebrow: 'YOUR LEARNING JOURNEY', pathTitle: 'Six steps to AI fluency',
+    pathIntro: 'Move through each stage at your own pace. Your progress is tracked as you practise.',
+    pathWords: 'Vocabulary', pathWordsSub: 'Build your AI word bank', pathReading: 'Reading', pathReadingSub: 'Understand the big ideas',
+    pathListening: 'Listening', pathListeningSub: 'Train your ear', pathSpeaking: 'Speaking', pathSpeakingSub: 'Speak with confidence',
+    pathWriting: 'Writing', pathWritingSub: 'Express your ideas', pathChallenge: 'AI Challenge', pathChallengeSub: 'Review what you learned',
+    navHome: 'Home', navVocab: 'Vocabulary', navReading: 'Reading',
+    navListening: 'Listening', navSpeaking: 'Speaking', navWriting: 'Writing',
+    navCrossword: 'AI Challenge',
+    heroBurst: 'ENGLISH FOR THE AI ERA',
+    heroSubtitle: 'A practical English learning experience',
+    designerRole: 'Lesson designer & developer',
+    heroDesc: 'Explore how AI works while building the English you need to talk about it. Learn key concepts, understand real-world examples, and practise all five language skills.',
+    startBtn: 'Start the Journey', certBtn: 'Certificate',
+    statXP: 'XP', statModules: 'Modules', statProgress: 'Progress',
+    vocabTitle: 'Vocabulary', vocabBadge: 'المفردات',
+    vocabIntro: 'Explore 12 essential Artificial Intelligence terms. Flip each card for a clear definition, an Arabic translation, and a practical example. Then match the first eight terms.',
+    matchTitle: 'Match English ↔ Arabic',
+    matched: 'Matched:', restart: 'Restart', playMatch: 'Play Matching Game',
+    readingTitle: 'Reading', readingBadge: 'القراءة',
+    readingIntro: 'Read the passage. Tap any word to hear it and see its meaning. Then answer the questions below.',
+    readAloud: 'Read Aloud', stopBtn: 'Stop', passageTitle: 'How Artificial Intelligence Learns',
+    questionsTitle: 'Comprehension Questions',
+    listeningTitle: 'Listening', listeningBadge: 'الاستماع',
+    listeningIntro: 'Listen to short explanations of core AI concepts. Choose a playback speed, replay each recording, and answer the question.',
+    speed: 'Speed:', speedSlow: 'Slow', speedNormal: 'Normal', speedFast: 'Fast',
+    speakingTitle: 'Speaking', speakingBadge: 'التحدث',
+    speakingIntro: 'Listen to each AI-related statement, then repeat it. The speech checker gives you a word-match score; manual practice is also available.',
+    listenBtn: 'Listen', transcriptPlaceholder: 'Your speech will appear here…',
+    markPracticed: '✓ Mark as Practiced', nextSentence: 'Next →',
+    writingTitle: 'Writing', writingBadge: 'الكتابة',
+    writingIntro: 'Rebuild meaningful sentences about Artificial Intelligence, then write a short original statement using the new vocabulary.',
+    unscrambleTitle: 'Build the Sentence',
+    checkBtn: 'Check ✓', resetBtn: '↻ Reset', skipBtn: 'Skip →',
+    freeWriteTitle: 'Free Writing',
+    freeWriteDesc: 'Write one or two sentences about AI. Use at least six words and include AI, data, or model.',
+    freeWritePlaceholder: 'Type your sentence here…',
+    crosswordTitle: 'AI Challenge', crosswordBadge: 'تحدي المفردات',
+    crosswordIntro: 'Nine AI words. Tap a square or a clue, then type with the keyboard below. Tap a crossing square again to switch direction.',
+    cwAcross: 'Across', cwDown: 'Down',
+    cwCheck: 'Check ✓', cwReset: '↻ Reset', cwReveal: 'Reveal all',
+    certHeading: 'Certificate of Achievement',
+    certCompleted: 'has successfully completed',
+    certCourse: 'English for Artificial Intelligence (AI)',
+    certXP: 'XP', certModules: 'Modules', certAccuracy: 'Accuracy',
+    certCredit: 'Designed & Developed by',
+    certPrint: 'Print', certClose: 'Close',
+    footerCopy: 'AI English Lab · An interactive English learning experience',
+    /* feedback strings */
+    pickEnglishFirst: 'Pick an English word first',
+    perfectMatch: 'Perfect! All 8 pairs matched!',
+    matchProgress: 'pairs matched',
+    correct: 'Correct!', wrong: 'Not quite. The correct answer is:',
+    speakingPractice: 'Practice the remaining sentences to complete the module.',
+    greatPronunciation: 'Great pronunciation! {pct}% matched ',
+    tryAgain: 'You said: "{text}" — try again ',
+    micNotSupported: 'Speech recognition is not supported in your browser. Use "Mark as Practiced".',
+    micDenied: 'Microphone permission denied.',
+    noSpeech: 'No speech detected. Try again.',
+    listeningNow: 'Listening… speak now ',
+    sentenceOf: 'Sentence {n} of {total}',
+    writingCorrect: 'Correct!', writingWrong: 'Not quite. Try a different order.',
+    writingEmpty: 'Tap words below to build the sentence…',
+    writingDone: '✓ Done',
+    freeWriteKeepGoing: 'Add at least six words and include AI, data, or model.',
+    freeWriteGood: 'Excellent sentence! +20 XP',
+    freeWriteLooksGood: 'Looks good!',
+    cwPerfect: 'Perfect! Crossword solved!',
+    cwTryAgain: 'Not yet — keep trying!',
+    cwSolvedCount: '{n}/{total} words solved',
+    moduleComplete: 'Module complete! +50 XP ',
+    journeyComplete: 'Journey complete! ',
+    speechUnsupported: 'Speech synthesis is not supported in this browser.',
+    cwHint:'Letter hint', cwLen:'letters', cwWrongN:'{n} wrong letters are marked in red', cwNoErrors:'No mistakes so far ✓', cwConfirm:'Tap again to confirm', cwRevealed:'Solution shown. Reset to earn points for unsolved words.',
+    nextStage:'Next stage', backHome:'Back to the map',close: 'Close'
+  },
+  ar: {
+    heroKicker: 'الإنجليزية لعصر الذكاء الاصطناعي', heroTitle: 'الذكاء الاصطناعي', heroTitleAccent: '— يغيّر طريقة تفكيرنا',
+    heroDuration: '45–60 دقيقة', heroLevel: 'B1–B2 · المستوى المتوسط', heroFormat: 'خمس مهارات لغوية + تحدٍ',
+    visualCaption: 'من البيانات إلى التنبؤات الذكية', pathEyebrow: 'رحلتك التعليمية', pathTitle: 'ست خطوات لفهم الذكاء الاصطناعي',
+    pathIntro: 'انتقل بين المراحل وفق سرعتك الخاصة. سنتابع تقدمك أثناء التدريب.',
+    pathWords: 'المفردات', pathWordsSub: 'ابنِ حصيلتك من مصطلحات AI', pathReading: 'القراءة', pathReadingSub: 'افهم الأفكار الأساسية',
+    pathListening: 'الاستماع', pathListeningSub: 'درّب أذنك على الإنجليزية', pathSpeaking: 'التحدث', pathSpeakingSub: 'تحدث بثقة',
+    pathWriting: 'الكتابة', pathWritingSub: 'عبّر عن أفكارك', pathChallenge: 'تحدي AI', pathChallengeSub: 'راجع ما تعلمته',
+    navHome: 'الرئيسية', navVocab: 'المفردات', navReading: 'القراءة',
+    navListening: 'الاستماع', navSpeaking: 'التحدث', navWriting: 'الكتابة',
+    navCrossword: 'تحدي الذكاء الاصطناعي',
+    heroBurst: 'الإنجليزية لعصر الذكاء الاصطناعي',
+    heroSubtitle: 'تجربة عملية لتعلّم اللغة الإنجليزية',
+    designerRole: 'تصميم وتطوير الدرس',
+    heroDesc: 'اكتشف كيف يعمل الذكاء الاصطناعي، وطوّر مفرداتك الإنجليزية للتحدث عنه. تعرّف على المفاهيم الأساسية والأمثلة الواقعية، وتدرّب على مهارات اللغة الخمس.',
+    startBtn: 'ابدأ الرحلة', certBtn: 'الشهادة',
+    statXP: 'نقاط', statModules: 'وحدات', statProgress: 'تقدم',
+    vocabTitle: 'المفردات', vocabBadge: 'Vocabulary',
+    vocabIntro: 'اكتشف ١٢ مصطلحاً أساسياً في الذكاء الاصطناعي. اقلب كل بطاقة لقراءة التعريف والترجمة العربية والمثال العملي، ثم طابق المصطلحات الثمانية الأولى.',
+    matchTitle: 'طابق المصطلح الإنجليزي مع معناه العربي',
+    matched: 'تمت المطابقة:', restart: 'إعادة', playMatch: 'ابدأ لعبة المطابقة',
+    readingTitle: 'القراءة', readingBadge: 'Reading',
+    readingIntro: 'اقرأ النص. انقر أي كلمة لسماعها ورؤية معناها. ثم أجب عن الأسئلة بالأسفل.',
+    readAloud: 'اقرأ بصوت عالٍ', stopBtn: 'إيقاف', passageTitle: 'كيف يتعلم الذكاء الاصطناعي',
+    questionsTitle: 'أسئلة الفهم',
+    listeningTitle: 'الاستماع', listeningBadge: 'Listening',
+    listeningIntro: 'استمع إلى شروحات قصيرة لمفاهيم الذكاء الاصطناعي. اختر سرعة التشغيل، وأعد الاستماع، ثم أجب عن السؤال.',
+    speed: 'السرعة:', speedSlow: 'بطيء', speedNormal: 'عادي', speedFast: 'سريع',
+    speakingTitle: 'التحدث', speakingBadge: 'Speaking',
+    speakingIntro: 'استمع إلى كل عبارة حول الذكاء الاصطناعي ثم كررها. يمنحك فاحص النطق نسبة تطابق للكلمات، ويمكنك أيضاً تحديد التدريب يدوياً.',
+    listenBtn: 'استمع', transcriptPlaceholder: 'سيظهر كلامك هنا…',
+    markPracticed: '✓ علّم كمُمارس', nextSentence: '→ التالية',
+    writingTitle: 'الكتابة', writingBadge: 'Writing',
+    writingIntro: 'أعد ترتيب الكلمات لتكوين جمل مفيدة حول الذكاء الاصطناعي، ثم اكتب عبارة قصيرة من إنشائك مستخدماً المفردات الجديدة.',
+    unscrambleTitle: 'كوّن الجملة',
+    checkBtn: 'تحقق ✓', resetBtn: '↻ إعادة', skipBtn: '→ تخطي',
+    freeWriteTitle: 'كتابة حرة',
+    freeWriteDesc: 'اكتب جملة أو جملتين عن الذكاء الاصطناعي. استخدم ست كلمات على الأقل، وأدرج AI أو data أو model.',
+    freeWritePlaceholder: 'اكتب جملتك هنا…',
+    crosswordTitle: 'تحدي الذكاء الاصطناعي', crosswordBadge: 'AI Vocabulary',
+    crosswordIntro: 'تسع كلمات عن الذكاء الاصطناعي. اضغط مربعاً أو تلميحاً ثم اكتب بلوحة المفاتيح أسفل الشبكة. اضغط مربع التقاطع مرتين لتغيير الاتجاه.',
+    cwAcross: 'أفقي', cwDown: 'عمودي',
+    cwCheck: 'تحقق ✓', cwReset: '↻ إعادة', cwReveal: 'اكشف الحل',
+    certHeading: 'شهادة إنجاز',
+    certCompleted: 'أكمل بنجاح',
+    certCourse: 'اللغة الإنجليزية للذكاء الاصطناعي',
+    certXP: 'نقاط', certModules: 'وحدات', certAccuracy: 'الدقة',
+    certCredit: 'تصميم وتطوير',
+    certPrint: 'طباعة', certClose: 'إغلاق',
+    footerCopy: 'مختبر الإنجليزية والذكاء الاصطناعي · تجربة تعليمية تفاعلية',
+    pickEnglishFirst: 'اختر كلمة إنجليزية أولاً',
+    perfectMatch: 'ممتاز! طابقت جميع الأزواج الثمانية!',
+    matchProgress: 'أزواج متطابقة',
+    correct: 'صحيح!', wrong: 'ليس تماماً. الإجابة الصحيحة هي:',
+    speakingPractice: 'تدرّب على الجمل المتبقية لإكمال الوحدة.',
+    greatPronunciation: 'نطق رائع! تطابق {pct}% ',
+    tryAgain: 'قلت: "{text}" — حاول مرة أخرى ',
+    micNotSupported: 'التعرف على الكلام غير مدعوم في متصفحك. استخدم "علّم كمُمارس".',
+    micDenied: 'تم رفض إذن الميكروفون.',
+    noSpeech: 'لم يتم اكتشاف كلام. حاول مرة أخرى.',
+    listeningNow: 'جارٍ الاستماع… تحدّث الآن ',
+    sentenceOf: 'الجملة {n} من {total}',
+    writingCorrect: 'صحيح!', writingWrong: 'ليس تماماً. جرّب ترتيباً مختلفاً.',
+    writingEmpty: 'انقر الكلمات بالأسفل لتكوين الجملة…',
+    writingDone: '✓ تم',
+    freeWriteKeepGoing: 'أضف ست كلمات على الأقل، وأدرج AI أو data أو model.',
+    freeWriteGood: 'جملة ممتازة! +20 XP',
+    freeWriteLooksGood: 'تبدو جيدة!',
+    cwPerfect: 'ممتاز! تم حل الكلمات المتقاطعة!',
+    cwTryAgain: 'ليس بعد — واصل المحاولة!',
+    cwSolvedCount: '{n}/{total} كلمات محلولة',
+    moduleComplete: 'اكتملت الوحدة! +50 XP ',
+    journeyComplete: 'اكتملت الرحلة! ',
+    speechUnsupported: 'تحويل النص إلى كلام غير مدعوم في هذا المتصفح.',
+    cwHint:'تلميح حرف', cwLen:'أحرف', cwWrongN:'الأحرف الخاطئة ({n}) مظللة بالأحمر', cwNoErrors:'لا أخطاء حتى الآن ✓', cwConfirm:'اضغط مجدداً للتأكيد', cwRevealed:'ظهر الحل. أعد اللعبة لكسب نقاط الكلمات غير المحلولة.',
+    nextStage:'المرحلة التالية', backHome:'العودة إلى الخريطة',close: 'إغلاق'
+  }
+};
+function t(key) { return (T[state.lang] && T[state.lang][key]) || key; }
+function tFormat(key, vars) {
+  let s = t(key);
+  Object.keys(vars).forEach(k => { s = s.replace('{' + k + '}', vars[k]); });
+  return s;
+}
+
+/* ============================================================
+   SFX MANAGER
+   ============================================================ */
+const SFX = (function() {
+  let ctx = null;
+  function getCtx() {
+    if (!ctx) {
+      try { ctx = new (window.AudioContext || window.webkitAudioContext)(); }
+      catch (e) { return null; }
+    }
+    if (ctx.state === 'suspended') ctx.resume();
+    return ctx;
+  }
+  function tone(freq, dur, type = 'sine', vol = 0.15) {
+    if (!state.sound) return;
+    const c = getCtx(); if (!c) return;
+    const o = c.createOscillator(), g = c.createGain();
+    o.type = type; o.frequency.setValueAtTime(freq, c.currentTime);
+    g.gain.setValueAtTime(vol, c.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001, c.currentTime + dur);
+    o.connect(g); g.connect(c.destination);
+    o.start(c.currentTime); o.stop(c.currentTime + dur);
+  }
+  return {
+    click: () => tone(800, 0.06, 'square', 0.06),
+    flip: () => { tone(500, 0.12, 'sine', 0.1); tone(700, 0.08, 'sine', 0.07); },
+    success: () => { tone(523, 0.1, 'sine', 0.12); setTimeout(() => tone(659, 0.1, 'sine', 0.12), 90); setTimeout(() => tone(784, 0.15, 'sine', 0.14), 180); },
+    error: () => { tone(200, 0.2, 'sawtooth', 0.09); tone(150, 0.25, 'square', 0.06); },
+    celebrate: () => [523, 659, 784, 1047].forEach((f, i) => setTimeout(() => tone(f, 0.2, 'sine', 0.13), i * 110)),
+    match: () => { tone(440, 0.08, 'sine', 0.1); setTimeout(() => tone(660, 0.08, 'sine', 0.1), 70); setTimeout(() => tone(880, 0.12, 'sine', 0.12), 140); },
+    pop: () => { tone(600, 0.05, 'sine', 0.1); tone(900, 0.04, 'sine', 0.07); },
+    type: () => tone(1200, 0.03, 'square', 0.04),
+    chime: () => { tone(880, 0.15, 'sine', 0.1); setTimeout(() => tone(1100, 0.2, 'sine', 0.11), 120); }
+  };
+})();
+
+/* ============================================================
+   TTS
+   ============================================================ */
+const TTS = (function() {
+  let voice = null;
+  function pickVoice() {
+    if (!('speechSynthesis' in window)) return;
+    const voices = speechSynthesis.getVoices();
+    voice = voices.find(v => /en-US/i.test(v.lang) && /female|samantha|zira|google/i.test(v.name))
+          || voices.find(v => /en-US/i.test(v.lang))
+          || voices.find(v => /^en/i.test(v.lang))
+          || null;
+  }
+  if ('speechSynthesis' in window) {
+    pickVoice();
+    speechSynthesis.onvoiceschanged = pickVoice;
+  }
+  function speak(text, rate = 0.92, onStart, onEnd) {
+    if (!state.sound) { if (onEnd) onEnd(); return; }
+    if (!('speechSynthesis' in window)) { toast(t('speechUnsupported'), 'error'); if (onEnd) onEnd(); return; }
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-US';
+    u.rate = rate;
+    u.pitch = 1;
+    if (voice) u.voice = voice;
+    if (onStart) u.onstart = onStart;
+    if (onEnd) u.onend = onEnd;
+    speechSynthesis.speak(u);
+  }
+  function stop() { if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+  return { speak, stop };
+})();
+function stopSpeaking() { TTS.stop(); }
+function speakWord(text, btn) {
+  if (btn) {
+    btn.classList.add('speaking');
+    TTS.speak(text, 0.9, null, () => btn.classList.remove('speaking'));
+  } else {
+    TTS.speak(text, 0.9);
+  }
+}
+
+/* ============================================================
+   PARTICLES
+   ============================================================ */
+(function initParticles() {
+  const container = $('#particles');
+  const colors = ['#feca57','#ff6b6b','#6c2bd9','#2a9d8f','#ff8c42','#e63946','#a29bfe','#4a90d9'];
+  for (let i = 0; i < 40; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    p.style.left = Math.random() * 100 + '%';
+    const size = Math.random() * 7 + 3;
+    p.style.width = size + 'px';
+    p.style.height = size + 'px';
+    p.style.background = colors[Math.floor(Math.random() * colors.length)];
+    p.style.animationDuration = (Math.random() * 18 + 12) + 's';
+    p.style.animationDelay = (Math.random() * 18) + 's';
+    container.appendChild(p);
+  }
+})();
+
+/* ============================================================
+   XP / PROGRESS
+   ============================================================ */
+function addXP(n) {
+  state.xp += n;
+  const pill = $('#xpPill');
+  pill.classList.add('pulse');
+  setTimeout(() => pill.classList.remove('pulse'), 260);
+  updateXPDisplay();
+}
+function updateXPDisplay() {
+  $('#xpValue').textContent = state.xp;
+  $('#statXP').textContent = state.xp;
+  const pct = overallProgress();
+  $('#statPct').textContent = pct + '%';
+  let done = 0;
+  MODULE_KEYS.forEach(k => { if (isModuleDone(k)) done++; });
+  $('#statModules').textContent = done + '/6';
+  updateAllProgressBars();
+}
+function moduleScore(id) {
+  if (id === 'vocab') return state.vocabMatched.size;
+  if (id === 'reading') return Object.values(state.readingAnswers).filter(a => a.correct).length;
+  if (id === 'listening') return Object.values(state.listeningAnswers).filter(a => a.correct).length;
+  if (id === 'speaking') return state.speakingDone.size;
+  if (id === 'writing') return state.writingDone.size + (state.freeWriteDone ? 1 : 0);
+  if (id === 'crossword') return state.cwDone.size;
+  return 0;
+}
+function isModuleDone(id) {
+  if (id === 'writing') return state.writingDone.size >= 5 && state.freeWriteDone;
+  if (id === 'crossword') return state.cwSolved;
+  return moduleScore(id) >= MODULE_TOTALS[id];
+}
+function overallProgress() {
+  let sum = 0, tot = 0;
+  MODULE_KEYS.forEach(k => { sum += moduleScore(k); tot += MODULE_TOTALS[k]; });
+  return tot ? Math.round((sum / tot) * 100) : 0;
+}
+function updateAllProgressBars() {
+  saveProgress();
+  paintHome();
+  MODULE_KEYS.forEach(id => {
+    const bar = document.getElementById(id + 'ProgressBar');
+    if (bar) {
+      const pct = (moduleScore(id) / MODULE_TOTALS[id]) * 100;
+      bar.style.width = Math.min(pct, 100) + '%';
+      const wrap = bar.parentElement;
+      if (wrap) { wrap.setAttribute('role', 'progressbar'); wrap.setAttribute('aria-valuemin', '0'); wrap.setAttribute('aria-valuemax', '100'); wrap.setAttribute('aria-valuenow', String(Math.round(Math.min(pct, 100)))); }
+    }
+  });
+}
+function markModuleDone(id) {
+  if (id === 'writing') { state.writingDone.size >= 5 && (state.freeWriteDone = true); }
+  if (id === 'crossword') state.cwSolved = true;
+  addXP(50);
+  toast(t('moduleComplete'), 'success');
+  confetti(60);
+  setTimeout(() => {
+    if (MODULE_KEYS.every(k => isModuleDone(k))) {
+      toast(t('journeyComplete'), 'gold');
+      confetti(150);
+      SFX.celebrate();
+    }
+  }, 500);
+}
+
+/* ============================================================
+   VOCABULARY
+   ============================================================ */
+const VOCAB = [
+  { en: 'Artificial Intelligence', ar: 'الذكاء الاصطناعي', emoji: '', defEn: 'Computer systems designed to perform tasks that usually require human intelligence.', defAr: 'أنظمة حاسوبية صُممت لتنفيذ مهام تتطلب عادةً ذكاءً بشرياً.', exEn: 'Artificial intelligence can help people analyse information.', exAr: 'يمكن للذكاء الاصطناعي مساعدة الناس على تحليل المعلومات.' },
+  { en: 'Machine Learning', ar: 'تعلّم الآلة', emoji: '', defEn: 'A field of AI in which systems learn patterns from examples and data.', defAr: 'مجال من الذكاء الاصطناعي تتعلم فيه الأنظمة الأنماط من الأمثلة والبيانات.', exEn: 'Machine learning can identify patterns in images.', exAr: 'يمكن لتعلّم الآلة تحديد الأنماط في الصور.' },
+  { en: 'Neural Network', ar: 'شبكة عصبية', emoji: '', defEn: 'A computing system inspired by the connected neurons in the human brain.', defAr: 'نظام حاسوبي مستوحى من ترابط الخلايا العصبية في الدماغ البشري.', exEn: 'A neural network can learn to recognise speech.', exAr: 'يمكن للشبكة العصبية تعلم التعرّف على الكلام.' },
+  { en: 'Training Data', ar: 'بيانات التدريب', emoji: '', defEn: 'Examples used to teach an AI model to recognise patterns.', defAr: 'أمثلة تُستخدم لتعليم نموذج الذكاء الاصطناعي التعرّف على الأنماط.', exEn: 'The model needs reliable training data.', exAr: 'يحتاج النموذج إلى بيانات تدريب موثوقة.' },
+  { en: 'AI Model', ar: 'نموذج ذكاء اصطناعي', emoji: '◈', defEn: 'A system trained to find patterns and produce a result from new information.', defAr: 'نظام دُرّب على اكتشاف الأنماط وإنتاج نتيجة من معلومات جديدة.', exEn: 'The AI model can classify new pictures.', exAr: 'يمكن لنموذج الذكاء الاصطناعي تصنيف صور جديدة.' },
+  { en: 'Algorithm', ar: 'خوارزمية', emoji: '', defEn: 'A set of clear steps used to solve a problem or complete a task.', defAr: 'مجموعة من الخطوات الواضحة لحل مشكلة أو تنفيذ مهمة.', exEn: 'An algorithm guides how data is processed.', exAr: 'توجّه الخوارزمية طريقة معالجة البيانات.' },
+  { en: 'Prompt', ar: 'موجّه / تعليمة', emoji: '', defEn: 'An instruction or request that a person gives to an AI tool.', defAr: 'تعليمة أو طلب يقدمه الشخص إلى أداة ذكاء اصطناعي.', exEn: 'A clear prompt helps the AI understand the task.', exAr: 'يساعد الموجّه الواضح الذكاء الاصطناعي على فهم المهمة.' },
+  { en: 'Generative AI', ar: 'الذكاء الاصطناعي التوليدي', emoji: '', defEn: 'AI that creates new content, such as text, images, audio, or code.', defAr: 'ذكاء اصطناعي ينشئ محتوى جديداً مثل النصوص والصور والصوت والشفرة.', exEn: 'Generative AI can draft a short story.', exAr: 'يمكن للذكاء الاصطناعي التوليدي كتابة مسودة قصة قصيرة.' },
+  { en: 'Natural Language Processing', ar: 'معالجة اللغة الطبيعية', emoji: '', defEn: 'A field of AI that helps computers work with human language.', defAr: 'مجال من الذكاء الاصطناعي يساعد الحواسيب على التعامل مع اللغة البشرية.', exEn: 'Natural language processing can support translation.', exAr: 'يمكن لمعالجة اللغة الطبيعية دعم الترجمة.' },
+  { en: 'Prediction', ar: 'تنبؤ', emoji: '', defEn: 'An estimate of what may happen, based on available information.', defAr: 'تقدير لما قد يحدث استناداً إلى المعلومات المتاحة.', exEn: 'The model makes a prediction from the input.', exAr: 'ينشئ النموذج تنبؤاً استناداً إلى المدخلات.' },
+  { en: 'Bias', ar: 'تحيّز', emoji: '', defEn: 'An unfair preference or pattern that can affect data or AI results.', defAr: 'ميل أو نمط غير عادل قد يؤثر في البيانات أو نتائج الذكاء الاصطناعي.', exEn: 'Biased training data can lead to unfair results.', exAr: 'قد تؤدي بيانات التدريب المتحيزة إلى نتائج غير عادلة.' },
+  { en: 'Hallucination', ar: 'معلومة مختلقة من النموذج', emoji: '', defEn: 'An AI-generated statement that sounds convincing but is incorrect or made up.', defAr: 'عبارة ينتجها الذكاء الاصطناعي وتبدو مقنعة لكنها غير صحيحة أو مختلقة.', exEn: 'Always check a possible AI hallucination.', exAr: 'تحقق دائماً من أي معلومة قد يكون النموذج اختلقها.' }
+];
+
+function renderVocab() {
+  const grid = $('#vocabGrid');
+  grid.innerHTML = '';
+  VOCAB.forEach(v => {
+    const card = document.createElement('div');
+    card.className = 'vocab-card';
+    card.setAttribute('role', 'button');
+    card.tabIndex = 0;
+    card.setAttribute('aria-label', `${v.en}. ${state.lang === 'ar' ? 'انقر لعرض المعنى' : 'Press to reveal the definition'}`);
+    card.innerHTML = `
+      <button class="vocab-speaker" data-word="${v.en}" aria-label="Listen">${IC("sound")}</button>
+      <div class="vocab-card-inner">
+        <div class="vocab-face front">
+          <svg class="art" viewBox="0 0 48 48" style="--h:${VOCAB.indexOf(v)*47}"><path d="${ART[VOCAB.indexOf(v)]}"/></svg>
+          <span class="vocab-word">${v.en}</span>
+          <span class="vocab-tap-hint" data-i18n-hint>tap to flip</span>
+        </div>
+        <div class="vocab-face back">
+          <span class="lbl">${t('lDef')}</span><span class="vocab-def">${state.lang === 'ar' ? v.defAr : v.defEn}</span>
+          <span class="vocab-ar">${v.ar}</span>
+          <span class="lbl">${t('lEx')}</span><span class="vocab-example">${state.lang === 'ar' ? v.exAr : v.exEn}</span>
+        </div>
+      </div>`;
+    const flipCard = (e) => {
+      if (e && e.target.closest('.vocab-speaker')) return;
+      card.classList.toggle('flipped');
+      card.setAttribute('aria-pressed', card.classList.contains('flipped') ? 'true' : 'false');
+      SFX.flip();
+    };
+    card.addEventListener('click', flipCard);
+    card.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flipCard(e); }
+    });
+    card.querySelector('.vocab-speaker').addEventListener('click', (e) => {
+      e.stopPropagation();
+      SFX.click();
+      speakWord(v.en, e.currentTarget);
+    });
+    grid.appendChild(card);
+  });
+}
+
+/* ---- Matching Game ---- */
+const MATCH_DATA = VOCAB.slice(0, 8);
+let matchSelectedLeft = null;
+let matchLock = false;
+
+function startMatch() {
+  $('#matchContainer').style.display = 'block';
+  $('#playMatchBtn').style.display = 'none';
+  renderMatch();
+  $('#matchContainer').scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+function renderMatch() {
+  const left = $('#matchLeft');
+  const right = $('#matchRight');
+  left.innerHTML = '';
+  right.innerHTML = '';
+  matchSelectedLeft = null;
+  matchLock = false;
+
+  const leftItems = shuffle(MATCH_DATA);
+  const rightItems = shuffle(MATCH_DATA);
+
+  leftItems.forEach(v => {
+    const btn = document.createElement('button');
+    btn.className = 'match-item';
+    btn.textContent = v.en;
+    btn.dataset.en = v.en;
+    if (state.vocabMatched.has(v.en)) btn.classList.add('matched');
+    btn.onclick = () => selectLeft(btn);
+    left.appendChild(btn);
+  });
+  rightItems.forEach(v => {
+    const btn = document.createElement('button');
+    btn.className = 'match-item';
+    btn.textContent = v.ar;
+    btn.setAttribute('dir', 'rtl');
+    btn.dataset.en = v.en;
+    if (state.vocabMatched.has(v.en)) btn.classList.add('matched');
+    btn.onclick = () => selectRight(btn);
+    right.appendChild(btn);
+  });
+  updateMatchScore();
+}
+function selectLeft(btn) {
+  if (matchLock || btn.classList.contains('matched')) return;
+  $$('#matchLeft .match-item').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  matchSelectedLeft = btn;
+}
+function selectRight(btn) {
+  if (matchLock || btn.classList.contains('matched')) return;
+  if (!matchSelectedLeft) { toast(t('pickEnglishFirst')); return; }
+
+  if (btn.dataset.en === matchSelectedLeft.dataset.en) {
+    state.vocabMatched.add(btn.dataset.en);
+    matchSelectedLeft.classList.remove('selected');
+    matchSelectedLeft.classList.add('matched');
+    btn.classList.add('matched');
+    matchSelectedLeft = null;
+    addXP(5);
+    SFX.match();
+    updateMatchScore();
+    updateAllProgressBars();
+    if (state.vocabMatched.size === MATCH_DATA.length) {
+      markModuleDone('vocab');
+      toast(t('perfectMatch'), 'success');
+    }
+  } else {
+    matchLock = true;
+    btn.classList.add('shake');
+    matchSelectedLeft.classList.add('shake');
+    SFX.error();
+    setTimeout(() => {
+      btn.classList.remove('shake');
+      if (matchSelectedLeft) matchSelectedLeft.classList.remove('shake', 'selected');
+      matchSelectedLeft = null;
+      matchLock = false;
+    }, 480);
+  }
+}
+function updateMatchScore() {
+  $('#matchScore').textContent = state.vocabMatched.size;
+}
+
+/* ============================================================
+   READING PASSAGE + WORD POPOVER
+   ============================================================ */
+const READING_PASSAGE = `Artificial Intelligence (AI) is a field of computer science that develops systems able to perform tasks such as recognising patterns, understanding language, and making predictions. AI is already used in translation tools, navigation apps, hospitals, and customer services.
+
+Many AI systems learn through Machine Learning. During training, a model studies examples called training data. An algorithm helps the system adjust its internal settings so it can recognise patterns. After training, the model can use what it has learned to make a prediction about new information.
+
+Generative AI works with patterns in its training to create new content, including text, images, audio, and computer code. A person guides the tool with a prompt — an instruction or request. A clear prompt usually makes the task easier to understand.
+
+AI can be useful, but it is not always correct. Training data may contain bias, and an AI tool may produce a confident-sounding hallucination: information that is false or invented. People should check important results, protect private information, and use AI responsibly.`;
+
+const WORD_DICT = {
+  artificial:   { pos: 'adj.', def: 'Made by humans, not natural.', defAr: 'مصنوع بواسطة البشر، ليس طبيعياً.', ex: 'Artificial flowers look real.', exAr: 'الزهور الاصطناعية تبدو حقيقية.' },
+  intelligence: { pos: 'n.', def: 'The ability to learn and understand.', defAr: 'القدرة على التعلم والفهم.', ex: 'She has high intelligence.', exAr: 'لديها ذكاء عالٍ.' },
+  ai:           { pos: 'n.', def: 'Artificial Intelligence — machines that can think.', defAr: 'الذكاء الاصطناعي — آلات تستطيع التفكير.', ex: 'AI helps doctors.', exAr: 'يساعد الذكاء الاصطناعي الأطباء.' },
+  science:      { pos: 'n.', def: 'The study of the natural world.', defAr: 'دراسة العالم الطبيعي.', ex: 'Computer science is fun.', exAr: 'علوم الحاسوب ممتعة.' },
+  making:       { pos: 'v.', def: 'Creating something.', defAr: 'صنع شيء ما.', ex: 'I am making a website.', exAr: 'أنا أصنع موقعاً.' },
+  machines:     { pos: 'n.', def: 'Devices that do work.', defAr: 'أجهزة تؤدي عملاً.', ex: 'Machines help us every day.', exAr: 'تساعدنا الآلات كل يوم.' },
+  machine:      { pos: 'n.', def: 'A device that does work.', defAr: 'جهاز يؤدي عملاً.', ex: 'A robot is a machine.', exAr: 'الروبوت آلة.' },
+  think:        { pos: 'v.', def: 'To use your mind.', defAr: 'استخدام العقل.', ex: 'I think about code.', exAr: 'أفكر في الشفرة.' },
+  learn:        { pos: 'v.', def: 'To get new knowledge.', defAr: 'اكتساب معرفة جديدة.', ex: 'We learn English.', exAr: 'نتعلم الإنجليزية.' },
+  learns:       { pos: 'v.', def: 'Gets new knowledge.', defAr: 'يكتسب معرفة جديدة.', ex: 'AI learns from data.', exAr: 'يتعلم الذكاء الاصطناعي من البيانات.' },
+  learning:     { pos: 'n.', def: 'Gaining knowledge.', defAr: 'اكتساب المعرفة.', ex: 'Machine learning is powerful.', exAr: 'تعلّم الآلة قوي.' },
+  humans:       { pos: 'n.', def: 'People.', defAr: 'البشر.', ex: 'Humans and AI work together.', exAr: 'يعمل البشر والذكاء الاصطناعي معاً.' },
+  doctors:      { pos: 'n.', def: 'People who help sick patients.', defAr: 'أشخاص يساعدون المرضى.', ex: 'Doctors save lives.', exAr: 'الأطباء ينقذون الأرواح.' },
+  diseases:     { pos: 'n.', def: 'Illnesses.', defAr: 'أمراض.', ex: 'AI can detect diseases.', exAr: 'يمكن للذكاء الاصطناعي اكتشاف الأمراض.' },
+  cars:         { pos: 'n.', def: 'Vehicles with four wheels.', defAr: 'مركبات بأربع عجلات.', ex: 'Cars can drive safely.', exAr: 'يمكن للسيارات القيادة بأمان.' },
+  safely:       { pos: 'adv.', def: 'Without danger.', defAr: 'بدون خطر.', ex: 'Drive safely.', exAr: 'قُد بأمان.' },
+  translate:    { pos: 'v.', def: 'To change from one language to another.', defAr: 'التحويل من لغة إلى أخرى.', ex: 'AI can translate English.', exAr: 'يمكن للذكاء الاصطناعي ترجمة الإنجليزية.' },
+  languages:    { pos: 'n.', def: 'Systems of words (English, Arabic…).', defAr: 'أنظمة كلمات (الإنجليزية، العربية…).', ex: 'She speaks three languages.', exAr: 'تتحدث ثلاث لغات.' },
+  seconds:      { pos: 'n.', def: 'Units of time.', defAr: 'وحدات زمنية.', ex: 'Wait a few seconds.', exAr: 'انتظر بضع ثوانٍ.' },
+  data:         { pos: 'n.', def: 'Information.', defAr: 'معلومات.', ex: 'The AI learns from data.', exAr: 'يتعلم الذكاء الاصطناعي من البيانات.' },
+  computer:     { pos: 'n.', def: 'An electronic machine.', defAr: 'آلة إلكترونية.', ex: 'I use my computer daily.', exAr: 'أستخدم حاسوبي يومياً.' },
+  thousands:    { pos: 'num.', def: 'Very many (1000×).', defAr: 'عدد كبير جداً (١٠٠٠×).', ex: 'Thousands of people code.', exAr: 'آلاف الأشخاص يبرمجون.' },
+  pictures:     { pos: 'n.', def: 'Images.', defAr: 'صور.', ex: 'I take pictures with my phone.', exAr: 'ألتقط صوراً بهاتفي.' },
+  cats:         { pos: 'n.', def: 'Small furry animals.', defAr: 'حيوانات صغيرة فروية.', ex: 'Cats sleep a lot.', exAr: 'القطط تنام كثيراً.' },
+  recognize:    { pos: 'v.', def: 'To know something you have seen before.', defAr: 'معرفة شيء رأيته سابقاً.', ex: 'AI can recognize faces.', exAr: 'يمكن للذكاء الاصطناعي التعرف على الوجوه.' },
+  process:      { pos: 'n.', def: 'A series of steps.', defAr: 'سلسلة من الخطوات.', ex: 'Learning is a process.', exAr: 'التعلم عملية.' },
+  called:       { pos: 'v.', def: 'Named.', defAr: 'مُسمّى.', ex: 'This is called coding.', exAr: 'هذا يُسمى البرمجة.' },
+  programmers:  { pos: 'n.', def: 'People who write code.', defAr: 'أشخاص يكتبون الشفرة.', ex: 'Programmers build apps.', exAr: 'المبرمجون يبنون التطبيقات.' },
+  write:        { pos: 'v.', def: 'To create text or code.', defAr: 'إنشاء نص أو شفرة.', ex: 'I write code.', exAr: 'أكتب الشفرة.' },
+  algorithms:   { pos: 'n.', def: 'Step-by-step instructions.', defAr: 'تعليمات خطوة بخطوة.', ex: 'Algorithms solve problems.', exAr: 'الخوارزميات تحل المشكلات.' },
+  instructions: { pos: 'n.', def: 'Directions on how to do something.', defAr: 'إرشادات حول كيفية القيام بشيء.', ex: 'Read the instructions first.', exAr: 'اقرأ التعليمات أولاً.' },
+  teach:        { pos: 'v.', def: 'To help someone learn.', defAr: 'مساعدة شخص على التعلم.', ex: 'Teachers teach students.', exAr: 'المعلمون يعلّمون الطلاب.' },
+  bug:          { pos: 'n.', def: 'A mistake in code.', defAr: 'خطأ في الشفرة.', ex: 'There is a bug in my program.', exAr: 'هناك خطأ في برنامجي.' },
+  mistake:      { pos: 'n.', def: 'Something wrong.', defAr: 'شيء خاطئ.', ex: 'Everyone makes a mistake.', exAr: 'الجميع يخطئ.' },
+  code:         { pos: 'n.', def: 'Instructions for a computer.', defAr: 'تعليمات للحاسوب.', ex: 'Code makes apps work.', exAr: 'الشفرة تجعل التطبيقات تعمل.' },
+  debugging:    { pos: 'n.', def: 'Fixing mistakes in code.', defAr: 'إصلاح الأخطاء في الشفرة.', ex: 'Debugging takes time.', exAr: 'تصحيح الأخطاء يستغرق وقتاً.' },
+  fixing:       { pos: 'v.', def: 'Repairing something.', defAr: 'إصلاح شيء ما.', ex: 'Fixing bugs is important.', exAr: 'إصلاح الأخطاء مهم.' },
+  powerful:     { pos: 'adj.', def: 'Very strong.', defAr: 'قوي جداً.', ex: 'AI is powerful.', exAr: 'الذكاء الاصطناعي قوي.' },
+  guide:        { pos: 'v.', def: 'To show the way.', defAr: 'إظهار الطريق.', ex: 'Humans guide AI.', exAr: 'البشر يوجّهون الذكاء الاصطناعي.' },
+  responsibly:  { pos: 'adv.', def: 'In a careful and correct way.', defAr: 'بطريقة حذرة وصحيحة.', ex: 'Use AI responsibly.', exAr: 'استخدم الذكاء الاصطناعي بمسؤولية.' },
+  /* function words */
+  the: { pos: 'art.', def: 'Definite article.', defAr: 'أداة تعريف.', ex: 'the book', exAr: 'الكتاب' },
+  is: { pos: 'v.', def: 'Form of "to be".', defAr: 'صيغة من "يكون".', ex: 'She is happy.', exAr: 'هي سعيدة.' },
+  are: { pos: 'v.', def: 'Form of "to be".', defAr: 'صيغة من "يكون".', ex: 'They are here.', exAr: 'هم هنا.' },
+  of: { pos: 'prep.', def: 'Belonging to.', defAr: 'يعود إلى.', ex: 'the color of the sky', exAr: 'لون السماء' },
+  and: { pos: 'conj.', def: 'Connects words.', defAr: 'يربط الكلمات.', ex: 'cats and dogs', exAr: 'قطط وكلاب' },
+  to: { pos: 'prep.', def: 'Shows direction.', defAr: 'يُظهر الاتجاه.', ex: 'go to school', exAr: 'اذهب إلى المدرسة' },
+  in: { pos: 'prep.', def: 'Inside.', defAr: 'داخل.', ex: 'in the box', exAr: 'في الصندوق' },
+  a: { pos: 'art.', def: 'One; indefinite article.', defAr: 'واحد؛ أداة تنكير.', ex: 'a cat', exAr: 'قطة' },
+  an: { pos: 'art.', def: 'Indefinite article before vowels.', defAr: 'أداة تنكير قبل حرف متحرك.', ex: 'an apple', exAr: 'تفاحة' },
+  it: { pos: 'pron.', def: 'Refers to a thing.', defAr: 'يشير إلى شيء.', ex: 'It is raining.', exAr: 'إنها تمطر.' },
+  we: { pos: 'pron.', def: 'You and I.', defAr: 'أنت وأنا.', ex: 'We code together.', exAr: 'نبرمج معاً.' },
+  us: { pos: 'pron.', def: 'You and me.', defAr: 'أنت وأنا (مفعول).', ex: 'Help us, please.', exAr: 'ساعدنا، من فضلك.' },
+  but: { pos: 'conj.', def: 'However.', defAr: 'لكن.', ex: 'I am tired but happy.', exAr: 'أنا متعب لكن سعيد.' },
+  how: { pos: 'adv.', def: 'In what way.', defAr: 'كيف.', ex: 'How does it work?', exAr: 'كيف يعمل؟' },
+  does: { pos: 'v.', def: 'Form of "do".', defAr: 'صيغة من "يفعل".', ex: 'She does her work.', exAr: 'هي تفعل عملها.' },
+  from: { pos: 'prep.', def: 'Showing origin.', defAr: 'يُظهر المصدر.', ex: 'from Egypt', exAr: 'من مصر' },
+  when: { pos: 'conj.', def: 'At the time that.', defAr: 'في الوقت الذي.', ex: 'When it rains, I stay in.', exAr: 'عندما تمطر، أبقى في الداخل.' },
+  you: { pos: 'pron.', def: 'The person spoken to.', defAr: 'الشخص المخاطب.', ex: 'You are smart.', exAr: 'أنت ذكي.' },
+  show: { pos: 'v.', def: 'To display.', defAr: 'إظهار.', ex: 'Show me the code.', exAr: 'أرني الشفرة.' },
+  this: { pos: 'pron.', def: 'Refers to something near.', defAr: 'يشير إلى شيء قريب.', ex: 'This is my laptop.', exAr: 'هذا حاسوبي المحمول.' },
+  which: { pos: 'pron.', def: 'Refers to a thing.', defAr: 'يشير إلى شيء.', ex: 'The code, which works, is great.', exAr: 'الشفرة التي تعمل رائعة.' },
+  that: { pos: 'conj.', def: 'Introduces a clause.', defAr: 'يقدّم جملة.', ex: 'I know that you code.', exAr: 'أعلم أنك تبرمج.' },
+  always: { pos: 'adv.', def: 'Every time.', defAr: 'كل مرة.', ex: 'Always test your code.', exAr: 'اختبر شفرتك دائماً.' },
+  use: { pos: 'v.', def: 'To employ.', defAr: 'استخدام.', ex: 'Use a debugger.', exAr: 'استخدم أداة تصحيح.' },
+  like: { pos: 'prep.', def: 'Similar to.', defAr: 'مثل.', ex: 'AI thinks like humans.', exAr: 'يفكر الذكاء الاصطناعي مثل البشر.' },
+  today: { pos: 'adv.', def: 'On this day.', defAr: 'في هذا اليوم.', ex: 'Today is Monday.', exAr: 'اليوم الاثنين.' },
+  helps: { pos: 'v.', def: 'Makes easier.', defAr: 'يسهّل.', ex: 'AI helps doctors.', exAr: 'يساعد الذكاء الاصطناعي الأطباء.' },
+  find: { pos: 'v.', def: 'To discover.', defAr: 'اكتشاف.', ex: 'Find the bug.', exAr: 'ابحث عن الخطأ.' },
+  drive: { pos: 'v.', def: 'To control a vehicle.', defAr: 'قيادة مركبة.', ex: 'Cars drive on roads.', exAr: 'السيارات تسير على الطرق.' },
+  must: { pos: 'v.', def: 'Have to.', defAr: 'يجب.', ex: 'You must try.', exAr: 'يجب أن تحاول.' },
+
+  field: { pos: 'n.', def: 'An area of study or work.', defAr: 'مجال من مجالات الدراسة أو العمل.', ex: 'AI is a fast-growing field.', exAr: 'الذكاء الاصطناعي مجال سريع النمو.' },
+  developing: { pos: 'v.', def: 'Creating or improving something.', defAr: 'إنشاء شيء أو تطويره.', ex: 'Researchers are developing new tools.', exAr: 'يطوّر الباحثون أدوات جديدة.' },
+  systems: { pos: 'n.', def: 'Connected parts that work together.', defAr: 'أجزاء مترابطة تعمل معاً.', ex: 'AI systems process information.', exAr: 'تعالج أنظمة الذكاء الاصطناعي المعلومات.' },
+  tasks: { pos: 'n.', def: 'Pieces of work that need to be done.', defAr: 'أعمال أو مهام ينبغي تنفيذها.', ex: 'AI can automate simple tasks.', exAr: 'يمكن للذكاء الاصطناعي أتمتة المهام البسيطة.' },
+  recognising: { pos: 'v.', def: 'Identifying something that is known or familiar.', defAr: 'تحديد شيء معروف أو مألوف.', ex: 'The model is recognising patterns.', exAr: 'يتعرّف النموذج على الأنماط.' },
+  patterns: { pos: 'n.', def: 'Repeated features or ways something happens.', defAr: 'سمات أو طرق متكررة لحدوث الأشياء.', ex: 'The system finds patterns in data.', exAr: 'يجد النظام أنماطاً في البيانات.' },
+  understanding: { pos: 'n.', def: 'Knowing the meaning of something.', defAr: 'معرفة معنى شيء ما.', ex: 'Language understanding is useful.', exAr: 'فهم اللغة أمر مفيد.' },
+  predictions: { pos: 'n.', def: 'Statements about what may happen.', defAr: 'عبارات حول ما قد يحدث.', ex: 'Weather apps make predictions.', exAr: 'تقدم تطبيقات الطقس تنبؤات.' },
+  translation: { pos: 'n.', def: 'Changing text or speech into another language.', defAr: 'تحويل النص أو الكلام إلى لغة أخرى.', ex: 'AI supports translation.', exAr: 'يدعم الذكاء الاصطناعي الترجمة.' },
+  navigation: { pos: 'n.', def: 'Finding and following a route.', defAr: 'العثور على مسار واتباعه.', ex: 'Navigation apps suggest routes.', exAr: 'تقترح تطبيقات الملاحة المسارات.' },
+  hospitals: { pos: 'n.', def: 'Places where people receive medical care.', defAr: 'أماكن يتلقى فيها الناس الرعاية الطبية.', ex: 'Hospitals use digital tools.', exAr: 'تستخدم المستشفيات أدوات رقمية.' },
+  customer: { pos: 'n.', def: 'A person who buys or uses a service.', defAr: 'شخص يشتري خدمة أو يستخدمها.', ex: 'A customer asks a question.', exAr: 'يطرح العميل سؤالاً.' },
+  services: { pos: 'n.', def: 'Useful work provided to people.', defAr: 'أعمال أو خدمات تُقدّم للناس.', ex: 'AI supports customer services.', exAr: 'يدعم الذكاء الاصطناعي خدمة العملاء.' },
+  through: { pos: 'prep.', def: 'By using or by means of something.', defAr: 'عن طريق أو باستخدام شيء.', ex: 'The model learns through examples.', exAr: 'يتعلم النموذج عن طريق الأمثلة.' },
+  training: { pos: 'n.', def: 'The process of teaching or preparing a system.', defAr: 'عملية تعليم النظام أو إعداده.', ex: 'Training takes time.', exAr: 'يستغرق التدريب وقتاً.' },
+  model: { pos: 'n.', def: 'A trained system that processes input and produces output.', defAr: 'نظام مدرّب يعالج المدخلات وينتج مخرجات.', ex: 'The model analyses new data.', exAr: 'يحلل النموذج بيانات جديدة.' },
+  studies: { pos: 'v.', def: 'Examines or learns about something.', defAr: 'يفحص شيئاً أو يتعلم عنه.', ex: 'The model studies examples.', exAr: 'يدرس النموذج الأمثلة.' },
+  examples: { pos: 'n.', def: 'Things that show how an idea works.', defAr: 'أشياء توضح كيفية عمل فكرة ما.', ex: 'Use examples to explain the idea.', exAr: 'استخدم أمثلة لشرح الفكرة.' },
+  algorithm: { pos: 'n.', def: 'A set of steps used to solve a problem.', defAr: 'مجموعة خطوات تُستخدم لحل مشكلة.', ex: 'An algorithm processes the input.', exAr: 'تعالج الخوارزمية المدخلات.' },
+  adjust: { pos: 'v.', def: 'To change something slightly to improve it.', defAr: 'تغيير شيء قليلاً لتحسينه.', ex: 'The system adjusts its settings.', exAr: 'يعدّل النظام إعداداته.' },
+  internal: { pos: 'adj.', def: 'Existing or happening inside something.', defAr: 'موجود أو يحدث داخل شيء.', ex: 'The model updates internal settings.', exAr: 'يحدّث النموذج إعداداته الداخلية.' },
+  settings: { pos: 'n.', def: 'Options that control how something works.', defAr: 'خيارات تتحكم في طريقة عمل شيء.', ex: 'Check the privacy settings.', exAr: 'تحقق من إعدادات الخصوصية.' },
+  recognise: { pos: 'v.', def: 'To identify something.', defAr: 'التعرّف على شيء أو تحديده.', ex: 'AI can recognise a voice.', exAr: 'يمكن للذكاء الاصطناعي التعرّف على صوت.' },
+  learned: { pos: 'v.', def: 'Gained knowledge or skill.', defAr: 'اكتسب معرفة أو مهارة.', ex: 'The model uses what it learned.', exAr: 'يستخدم النموذج ما تعلمه.' },
+  new: { pos: 'adj.', def: 'Not known or seen before.', defAr: 'غير معروف أو غير مشاهد من قبل.', ex: 'The model receives new information.', exAr: 'يتلقى النموذج معلومات جديدة.' },
+  information: { pos: 'n.', def: 'Facts or details about something.', defAr: 'حقائق أو تفاصيل حول شيء ما.', ex: 'Check important information.', exAr: 'تحقق من المعلومات المهمة.' },
+  works: { pos: 'v.', def: 'Functions or operates.', defAr: 'يعمل أو يؤدي وظيفته.', ex: 'The tool works with text.', exAr: 'تعمل الأداة مع النصوص.' },
+  generative: { pos: 'adj.', def: 'Able to produce or create something.', defAr: 'قادر على إنتاج شيء أو إنشائه.', ex: 'Generative AI creates content.', exAr: 'ينشئ الذكاء الاصطناعي التوليدي محتوى.' },
+  creates: { pos: 'v.', def: 'Makes something new.', defAr: 'ينشئ شيئاً جديداً.', ex: 'The tool creates an image.', exAr: 'تنشئ الأداة صورة.' },
+  content: { pos: 'n.', def: 'Information or material made for people.', defAr: 'معلومات أو مواد تُعدّ للناس.', ex: 'AI can create digital content.', exAr: 'يمكن للذكاء الاصطناعي إنشاء محتوى رقمي.' },
+  including: { pos: 'prep.', def: 'Having something as part of a group.', defAr: 'يتضمن شيئاً بوصفه جزءاً من مجموعة.', ex: 'The app supports languages including Arabic.', exAr: 'يدعم التطبيق لغات منها العربية.' },
+  audio: { pos: 'n.', def: 'Sound that is recorded or played.', defAr: 'صوت يتم تسجيله أو تشغيله.', ex: 'The tool can generate audio.', exAr: 'يمكن للأداة توليد الصوت.' },
+  person: { pos: 'n.', def: 'A human being.', defAr: 'إنسان أو فرد.', ex: 'A person writes a prompt.', exAr: 'يكتب الشخص موجّهاً.' },
+  guides: { pos: 'v.', def: 'Shows someone or something what to do.', defAr: 'يوضح لشخص أو شيء ما ينبغي فعله.', ex: 'A user guides the tool.', exAr: 'يوجه المستخدم الأداة.' },
+  tool: { pos: 'n.', def: 'Something used to perform a task.', defAr: 'شيء يُستخدم لتنفيذ مهمة.', ex: 'An AI tool can summarise text.', exAr: 'يمكن لأداة ذكاء اصطناعي تلخيص النص.' },
+  instruction: { pos: 'n.', def: 'Information that tells someone what to do.', defAr: 'معلومة تخبر شخصاً بما ينبغي فعله.', ex: 'Follow the instruction carefully.', exAr: 'اتبع التعليمة بعناية.' },
+  request: { pos: 'n.', def: 'An act of asking for something.', defAr: 'طلب الحصول على شيء.', ex: 'The prompt is a request.', exAr: 'الموجّه عبارة عن طلب.' },
+  clear: { pos: 'adj.', def: 'Easy to understand.', defAr: 'سهل الفهم.', ex: 'Write a clear prompt.', exAr: 'اكتب موجّهاً واضحاً.' },
+  usually: { pos: 'adv.', def: 'In most situations.', defAr: 'في معظم الحالات.', ex: 'Clear instructions usually help.', exAr: 'تساعد التعليمات الواضحة عادةً.' },
+  correct: { pos: 'adj.', def: 'Accurate and free from mistakes.', defAr: 'دقيق وخالٍ من الأخطاء.', ex: 'Check that the answer is correct.', exAr: 'تحقق من أن الإجابة صحيحة.' },
+  contain: { pos: 'v.', def: 'To have something inside.', defAr: 'أن يشتمل الشيء على شيء آخر.', ex: 'A dataset may contain errors.', exAr: 'قد تحتوي مجموعة البيانات على أخطاء.' },
+  unfair: { pos: 'adj.', def: 'Not treating people equally.', defAr: 'لا يعامل الناس بالتساوي.', ex: 'Unfair results can cause harm.', exAr: 'قد تسبب النتائج غير العادلة ضرراً.' },
+  confident: { pos: 'adj.', def: 'Feeling or sounding certain.', defAr: 'يبدو واثقاً أو متأكداً.', ex: 'The answer sounds confident.', exAr: 'تبدو الإجابة واثقة.' },
+  hallucination: { pos: 'n.', def: 'An AI output that is false or invented but presented as true.', defAr: 'مخرج غير صحيح أو مختلق من الذكاء الاصطناعي ويُعرض كأنه حقيقة.', ex: 'A hallucination may include a fake source.', exAr: 'قد تتضمن المعلومة المختلقة مصدراً زائفاً.' },
+  false: { pos: 'adj.', def: 'Not true or correct.', defAr: 'غير صحيح أو غير حقيقي.', ex: 'The result may be false.', exAr: 'قد تكون النتيجة غير صحيحة.' },
+  invented: { pos: 'adj.', def: 'Created in the imagination rather than real.', defAr: 'مُختلق وليس حقيقياً.', ex: 'The system gave an invented example.', exAr: 'قدم النظام مثالاً مختلقاً.' },
+  people: { pos: 'n.', def: 'Human beings in general.', defAr: 'البشر عموماً.', ex: 'People should check AI results.', exAr: 'ينبغي للناس التحقق من نتائج AI.' },
+  check: { pos: 'v.', def: 'To examine something to make sure it is correct.', defAr: 'فحص شيء للتأكد من صحته.', ex: 'Check the source before sharing.', exAr: 'تحقق من المصدر قبل المشاركة.' },
+  important: { pos: 'adj.', def: 'Having great value or meaning.', defAr: 'ذو قيمة أو أهمية كبيرة.', ex: 'Check important facts.', exAr: 'تحقق من الحقائق المهمة.' },
+  results: { pos: 'n.', def: 'Things produced by an action or process.', defAr: 'أشياء تنتج عن فعل أو عملية.', ex: 'Compare the results.', exAr: 'قارن النتائج.' },
+  protect: { pos: 'v.', def: 'To keep something safe.', defAr: 'الحفاظ على شيء آمناً.', ex: 'Protect private information.', exAr: 'احمِ المعلومات الخاصة.' },
+  private: { pos: 'adj.', def: 'Personal and not for everyone to see.', defAr: 'شخصي وليس متاحاً للجميع.', ex: 'Do not share private details.', exAr: 'لا تشارك التفاصيل الخاصة.' },
+  responsibly: { pos: 'adv.', def: 'In a careful and ethical way.', defAr: 'بطريقة حذرة وأخلاقية.', ex: 'Use AI responsibly.', exAr: 'استخدم الذكاء الاصطناعي بمسؤولية.' },
+
+  prompt: { pos: 'n.', def: 'An instruction or request given to an AI system.', defAr: 'تعليمة أو طلب يقدّم إلى نظام ذكاء اصطناعي.', ex: 'A clear prompt helps the tool understand the task.', exAr: 'يساعد الموجّه الواضح الأداة على فهم المهمة.' },
+  bias: { pos: 'n.', def: 'An unfair preference or pattern in data or results.', defAr: 'ميل أو نمط غير عادل في البيانات أو النتائج.', ex: 'Bias in training data can affect an AI model.', exAr: 'قد يؤثر التحيز في بيانات التدريب على نموذج الذكاء الاصطناعي.' },
+  prediction: { pos: 'n.', def: 'An estimate of what may happen based on information.', defAr: 'تقدير لما قد يحدث بناءً على المعلومات.', ex: 'The model makes a prediction.', exAr: 'ينشئ النموذج تنبؤاً.' },
+  develops: { pos: 'v.', def: 'Creates, builds, or improves something over time.', defAr: 'ينشئ شيئاً أو يبنيه أو يحسّنه بمرور الوقت.', ex: 'The team develops AI systems.', exAr: 'يطوّر الفريق أنظمة الذكاء الاصطناعي.' },
+  used: { pos: 'v.', def: 'Put into action for a purpose.', defAr: 'تم توظيفه أو استخدامه لغرض ما.', ex: 'AI is used in translation.', exAr: 'يُستخدم الذكاء الاصطناعي في الترجمة.' },
+  understanding: { pos: 'n.', def: 'Knowing the meaning of information or language.', defAr: 'معرفة معنى المعلومات أو اللغة.', ex: 'Understanding language is a complex task.', exAr: 'فهم اللغة مهمة معقدة.' },
+};
+
+let activeWordElement = null;
+let activeWord = '';
+
+function renderReading() {
+  const container = $('#passageBody');
+  container.innerHTML = '';
+  const paragraphs = READING_PASSAGE.split('\n\n');
+  paragraphs.forEach(para => {
+    const p = document.createElement('p');
+    const tokens = para.match(/[a-zA-Z][a-zA-Z'-]*|[^a-zA-Z]+/g) || [];
+    tokens.forEach(token => {
+      if (/^[a-zA-Z]/.test(token)) {
+        const span = document.createElement('span');
+        span.className = 'word-click';
+        span.textContent = token;
+        span.dataset.word = token.toLowerCase().replace(/[^a-z'-]/g, '');
+        span.addEventListener('click', (e) => {
+          e.stopPropagation();
+          showWordPopover(token, span);
+        });
+        p.appendChild(span);
+      } else {
+        p.appendChild(document.createTextNode(token));
+      }
+    });
+    container.appendChild(p);
+  });
+}
+
+function showWordPopover(rawWord, element) {
+  const clean = rawWord.toLowerCase().replace(/[^a-z'-]/g, '');
+  const entry = WORD_DICT[clean];
+  const pop = $('#wordPopover');
+  $('#wpWord').textContent = rawWord;
+  $('#wpPos').textContent = entry ? entry.pos : '';
+  $('#wpDef').textContent = entry
+    ? (state.lang === 'ar' ? (entry.defAr || entry.def) : entry.def)
+    : (state.lang === 'ar' ? 'التعريف غير متوفر.' : 'Definition not available yet.');
+  $('#wpDefAr').textContent = (entry && state.lang !== 'ar') ? (entry.defAr || '') : '';
+  $('#wpEx').innerHTML = entry
+    ? `<strong>${state.lang === 'ar' ? 'مثال' : 'Example'}</strong>${state.lang === 'ar' ? (entry.exAr || entry.ex) : entry.ex}`
+    : '';
+
+  pop.style.visibility = 'hidden';
+  pop.classList.add('open');
+  const popRect = pop.getBoundingClientRect();
+
+  if (window.innerWidth > 640) {
+    const rect = element.getBoundingClientRect();
+    let left = rect.left + rect.width / 2 - popRect.width / 2;
+    let top = rect.bottom + 10;
+    if (top + popRect.height > window.innerHeight - 20) top = rect.top - popRect.height - 10;
+    left = Math.max(16, Math.min(left, window.innerWidth - popRect.width - 16));
+    top = Math.max(16, top);
+    pop.style.left = left + 'px';
+    pop.style.top = top + 'px';
+  }
+  pop.style.visibility = '';
+
+  if (activeWordElement) activeWordElement.classList.remove('active');
+  activeWordElement = element;
+  activeWord = rawWord;
+  element.classList.add('active');
+
+  speakWord(rawWord);
+}
+function closeWordPopover() {
+  $('#wordPopover').classList.remove('open');
+  if (activeWordElement) {
+    activeWordElement.classList.remove('active');
+    activeWordElement = null;
+  }
+}
+function replayWord() {
+  if (activeWord) speakWord(activeWord);
+}
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('.word-popover') && !e.target.closest('.word-click')) closeWordPopover();
+});
+
+function readPassageAloud() {
+  TTS.stop();
+  const sentences = READING_PASSAGE.match(/[^.!?]+[.!?]+/g) || [READING_PASSAGE];
+  const btn = $('#readAloudBtn');
+  if (btn) {
+    btn.classList.add('playing');
+    btn.innerHTML = '⏸ ' + (state.lang === 'ar' ? 'جارٍ القراءة' : 'Reading…');
+  }
+  SFX.chime();
+  speakSentences(sentences, 0, () => {
+    if (btn) {
+      btn.classList.remove('playing');
+      btn.innerHTML = '' + t('readAloud');
+    }
+  });
+}
+function speakSentences(sentences, index, done) {
+  if (index >= sentences.length) { if (done) done(); return; }
+  TTS.speak(sentences[index].trim(), 0.9, null, () => {
+    setTimeout(() => speakSentences(sentences, index + 1, done), 250);
+  });
+}
+
+/* Reading questions */
+const READING_QS = [
+  { qEn: 'What do many AI systems study during training?', qAr: 'ماذا تدرس أنظمة الذكاء الاصطناعي أثناء التدريب؟', optsEn: ['Training examples and data', 'Only computer games', 'Random music', 'Printed dictionaries'], optsAr: ['أمثلة وبيانات التدريب', 'ألعاب الحاسوب فقط', 'موسيقى عشوائية', 'قواميس مطبوعة'], correct: 0 },
+  { qEn: 'What is an AI model?', qAr: 'ما نموذج الذكاء الاصطناعي؟', optsEn: ['A trained system that finds patterns', 'A computer screen', 'A type of keyboard', 'A social media account'], optsAr: ['نظام مدرّب يكتشف الأنماط', 'شاشة حاسوب', 'نوع من لوحات المفاتيح', 'حساب تواصل اجتماعي'], correct: 0 },
+  { qEn: 'What does a prompt provide to an AI tool?', qAr: 'ماذا يقدم الموجّه لأداة الذكاء الاصطناعي؟', optsEn: ['An instruction or request', 'A battery', 'A network cable', 'A final grade'], optsAr: ['تعليمة أو طلباً', 'بطارية', 'كابل شبكة', 'درجة نهائية'], correct: 0 },
+  { qEn: 'What should people do with important AI-generated information?', qAr: 'ماذا ينبغي للناس فعله بالمعلومات المهمة التي ينتجها الذكاء الاصطناعي؟', optsEn: ['Accept it immediately', 'Check it and protect private data', 'Share it without reading', 'Assume it is always correct'], optsAr: ['قبولها فوراً', 'التحقق منها وحماية البيانات الخاصة', 'مشاركتها دون قراءة', 'افتراض صحتها دائماً'], correct: 1 }
+];
+
+function renderReadingQuestions() {
+  const wrap = $('#readingQuestions');
+  wrap.innerHTML = '';
+  READING_QS.forEach((q, qi) => {
+    const div = document.createElement('div');
+    div.className = 'question';
+    div.id = 'readQ' + qi;
+    const opts = state.lang === 'ar' ? q.optsAr : q.optsEn;
+
+    div.innerHTML = `
+      <div class="q-text">
+        <span class="q-num">${qi + 1}</span>
+        <span>${state.lang === 'ar' ? q.qAr : q.qEn}</span>
+      </div>
+      <div class="options" id="readOpts${qi}"></div>`;
+
+    const optsWrap = div.querySelector('.options');
+    const buttons = [];
+    let locked = !!state.readingAnswers[qi];
+
+    opts.forEach((opt, oi) => {
+      const b = document.createElement('button');
+      b.className = 'option';
+      b.innerHTML = `<span class="opt-letter">${String.fromCharCode(65 + oi)}</span><span>${opt}</span>`;
+      b.onclick = () => answerReading(qi, oi, buttons, q, div);
+      buttons.push(b);
+      optsWrap.appendChild(b);
+    });
+
+    if (state.readingAnswers[qi]) {
+      const ans = state.readingAnswers[qi];
+      buttons[q.correct].classList.add('correct');
+      if (ans.selected !== q.correct) {
+        buttons[ans.selected].classList.add('wrong');
+        div.classList.add('wrong-flash');
+      } else {
+        div.classList.add('correct-flash');
+      }
+      buttons.forEach(x => x.disabled = true);
+    }
+
+    wrap.appendChild(div);
+  });
+}
+function answerReading(qi, selected, buttons, q, div) {
+  if (state.readingAnswers[qi]) return;
+  const isCorrect = selected === q.correct;
+  if (!isCorrect) {
+    buttons[selected].classList.add('wrong');
+    buttons[selected].disabled = true;
+    div.classList.add('wrong-flash');
+    setTimeout(() => div.classList.remove('wrong-flash'), 550);
+    SFX.error();
+    return;
+  }
+  state.readingAnswers[qi] = { selected, correct: true };
+  buttons[q.correct].classList.add('correct');
+  div.classList.add('correct-flash');
+  buttons.forEach(x => x.disabled = true);
+  addXP(10);
+  SFX.pop();
+  updateAllProgressBars();
+  if (isModuleDone('reading') && !state.readingDone) {
+    state.readingDone = true;
+    markModuleDone('reading');
+  }
+}
+
+/* ============================================================
+   LISTENING
+   ============================================================ */
+const LISTENING_ITEMS = [
+  { text: 'An AI model learns patterns from training data.', qEn: 'What does the AI model learn from?', qAr: 'ممّ يتعلم نموذج الذكاء الاصطناعي؟', optsEn: ['Training data', 'Battery power', 'A printed map', 'A keyboard'], optsAr: ['بيانات التدريب', 'طاقة البطارية', 'خريطة مطبوعة', 'لوحة المفاتيح'], correct: 0 },
+  { text: 'A prompt is an instruction or request given to an AI tool.', qEn: 'What is a prompt?', qAr: 'ما الموجّه؟', optsEn: ['An instruction or request', 'A type of computer', 'A training centre', 'A prediction'], optsAr: ['تعليمة أو طلب', 'نوع من الحواسيب', 'مركز تدريب', 'تنبؤ'], correct: 0 },
+  { text: 'Generative AI can create text, images, audio, and code.', qEn: 'What can generative AI create?', qAr: 'ماذا يستطيع الذكاء الاصطناعي التوليدي إنشاءه؟', optsEn: ['Only numbers', 'Different types of content', 'Only spreadsheets', 'Only passwords'], optsAr: ['الأرقام فقط', 'أنواعاً مختلفة من المحتوى', 'جداول البيانات فقط', 'كلمات المرور فقط'], correct: 1 },
+  { text: 'Always verify important information produced by an AI system.', qEn: 'What should we do with important AI information?', qAr: 'ماذا ينبغي أن نفعل بالمعلومات المهمة التي ينتجها AI؟', optsEn: ['Verify it', 'Ignore every source', 'Share it immediately', 'Delete the original question'], optsAr: ['نتحقق منها', 'نتجاهل كل مصدر', 'نشاركها فوراً', 'نحذف السؤال الأصلي'], correct: 0 }
+];
+
+let listenRate = 0.9;
+
+function renderListening() {
+  const wrap = $('#listeningItems');
+  wrap.innerHTML = '';
+  LISTENING_ITEMS.forEach((item, idx) => {
+    const card = document.createElement('div');
+    card.className = 'listening-item';
+    card.id = 'listenItem' + idx;
+
+    const listener = document.createElement('div');
+    listener.className = 'listener';
+
+    const playBtn = document.createElement('button');
+    playBtn.className = 'play-btn';
+    playBtn.innerHTML = '▶';
+
+    const wave = document.createElement('div');
+    wave.className = 'wave';
+    for (let i = 0; i < 20; i++) {
+      const bar = document.createElement('i');
+      bar.style.height = (8 + Math.random() * 24) + 'px';
+      wave.appendChild(bar);
+    }
+
+    const speed = document.createElement('div');
+    speed.className = 'speed-ctrl';
+    speed.innerHTML = `<span>${t('speed')}</span>`;
+    [['speedSlow', 0.7], ['speedNormal', 0.9], ['speedFast', 1.1]].forEach(([key, val]) => {
+      const sb = document.createElement('button');
+      sb.className = 'speed-btn';
+      sb.textContent = t(key);
+      if (Math.abs(val - listenRate) < 0.05) sb.classList.add('active');
+      sb.onclick = () => {
+        listenRate = val;
+        $$('.speed-btn').forEach(x => x.classList.remove('active'));
+        sb.classList.add('active');
+      };
+      speed.appendChild(sb);
+    });
+
+    playBtn.onclick = () => {
+      SFX.click();
+      playBtn.classList.add('playing');
+      wave.classList.add('active');
+      playBtn.textContent = '⏸';
+      TTS.speak(item.text, listenRate, null, () => {
+        playBtn.classList.remove('playing');
+        wave.classList.remove('active');
+        playBtn.textContent = '▶';
+      });
+    };
+
+    listener.appendChild(playBtn);
+    listener.appendChild(wave);
+    listener.appendChild(speed);
+    card.appendChild(listener);
+
+    const qText = document.createElement('div');
+    qText.className = 'q-text';
+    qText.innerHTML = `<span class="q-num">${idx + 1}</span><span>${state.lang === 'ar' ? item.qAr : item.qEn}</span>`;
+    card.appendChild(qText);
+
+    const optsWrap = document.createElement('div');
+    optsWrap.className = 'options';
+    const opts = state.lang === 'ar' ? item.optsAr : item.optsEn;
+    const buttons = [];
+    opts.forEach((opt, oi) => {
+      const b = document.createElement('button');
+      b.className = 'option';
+      b.innerHTML = `<span class="opt-letter">${String.fromCharCode(65 + oi)}</span><span>${opt}</span>`;
+      b.onclick = () => answerListening(idx, oi, buttons, item, card);
+      buttons.push(b);
+      optsWrap.appendChild(b);
+    });
+
+    if (state.listeningAnswers[idx]) {
+      const ans = state.listeningAnswers[idx];
+      buttons[item.correct].classList.add('correct');
+      if (ans.selected !== item.correct) buttons[ans.selected].classList.add('wrong');
+      buttons.forEach(x => x.disabled = true);
+    }
+
+    card.appendChild(optsWrap);
+    wrap.appendChild(card);
+  });
+}
+function answerListening(idx, selected, buttons, item, card) {
+  if (state.listeningAnswers[idx]) return;
+  const isCorrect = selected === item.correct;
+  if (!isCorrect) {
+    buttons[selected].classList.add('wrong');
+    buttons[selected].disabled = true;
+    card.classList.add('wrong-flash');
+    setTimeout(() => card.classList.remove('wrong-flash'), 550);
+    SFX.error();
+    return;
+  }
+  state.listeningAnswers[idx] = { selected, correct: true };
+  buttons[item.correct].classList.add('correct');
+  card.classList.add('correct-flash');
+  buttons.forEach(x => x.disabled = true);
+  addXP(10);
+  SFX.pop();
+  updateAllProgressBars();
+  if (isModuleDone('listening') && !state.listeningDone) {
+    state.listeningDone = true;
+    markModuleDone('listening');
+  }
+}
+
+/* ============================================================
+   SPEAKING
+   ============================================================ */
+const SPEAK_ITEMS = [
+  'Artificial intelligence can learn patterns from data.',
+  'Machine learning helps computers improve through examples.',
+  'A clear prompt can produce a better response.',
+  'We should check AI-generated information before using it.'
+];
+let speakIndex = 0;
+let recognition = null;
+let isRecording = false;
+const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+const speechSupported = !!SpeechRecognition;
+
+function renderSpeaking() {
+  if (speakIndex >= SPEAK_ITEMS.length) speakIndex = 0;
+  $('#speakTarget').textContent = SPEAK_ITEMS[speakIndex];
+  $('#transcriptBox').innerHTML = `<span class="muted">${t('transcriptPlaceholder')}</span>`;
+  $('#speakStatus').textContent = tFormat('sentenceOf', { n: speakIndex + 1, total: SPEAK_ITEMS.length });
+  const mic = $('#micBtn');
+  mic.classList.remove('rec');
+  if (!speechSupported) {
+    mic.style.opacity = '.5';
+    mic.title = t('micNotSupported');
+  } else {
+    mic.style.opacity = '1';
+  }
+  updateAllProgressBars();
+}
+function speakTarget() {
+  TTS.speak(SPEAK_ITEMS[speakIndex], 0.85);
+}
+function toggleMic() {
+  if (!speechSupported) {
+    toast(t('micNotSupported'), 'error');
+    return;
+  }
+  if (isRecording) { recognition.stop(); return; }
+
+  TTS.stop();
+  recognition = new SpeechRecognition();
+  recognition.lang = 'en-US';
+  recognition.interimResults = false;
+  recognition.maxAlternatives = 1;
+
+  const mic = $('#micBtn');
+  mic.classList.add('rec');
+  isRecording = true;
+
+  recognition.onresult = (e) => {
+    evaluateSpeech(e.results[0][0].transcript);
+  };
+  recognition.onerror = (e) => {
+    mic.classList.remove('rec');
+    isRecording = false;
+    if (e.error === 'not-allowed') toast(t('micDenied'), 'error');
+    else if (e.error === 'no-speech') toast(t('noSpeech'), 'error');
+    else toast('Error: ' + e.error, 'error');
+  };
+  recognition.onend = () => {
+    mic.classList.remove('rec');
+    isRecording = false;
+  };
+  try {
+    recognition.start();
+    toast(t('listeningNow'));
+  } catch (err) {
+    mic.classList.remove('rec');
+    isRecording = false;
+  }
+}
+function evaluateSpeech(transcript) {
+  const target = SPEAK_ITEMS[speakIndex];
+  const targetWords = normalize(target).split(' ');
+  const saidSet = new Set(normalize(transcript).split(' '));
+  let hits = 0;
+  const box = $('#transcriptBox');
+  box.innerHTML = '';
+  targetWords.forEach(w => {
+    const span = document.createElement('span');
+    span.className = 'word';
+    span.textContent = w;
+    if (saidSet.has(w)) { span.classList.add('hit'); hits++; }
+    else span.classList.add('miss');
+    box.appendChild(span);
+    box.appendChild(document.createTextNode(' '));
+  });
+  const pct = Math.round((hits / targetWords.length) * 100);
+  if (pct >= 60) {
+    if (!state.speakingDone.has(speakIndex)) {
+      state.speakingDone.add(speakIndex);
+      addXP(15);
+      updateAllProgressBars();
+    }
+    toast(tFormat('greatPronunciation', { pct }), 'success');
+    SFX.success();
+    if (isModuleDone('speaking') && !state.speakingDoneMarked) {
+      state.speakingDoneMarked = true;
+      markModuleDone('speaking');
+    }
+  } else {
+    toast(tFormat('tryAgain', { text: transcript }), 'error');
+  }
+}
+function skipSpeak() {
+  if (!state.speakingDone.has(speakIndex)) {
+    state.speakingDone.add(speakIndex);
+    addXP(5);
+    updateAllProgressBars();
+  }
+  if (isModuleDone('speaking') && !state.speakingDoneMarked) {
+    state.speakingDoneMarked = true;
+    markModuleDone('speaking');
+  } else {
+    nextSpeak();
+  }
+}
+function nextSpeak() {
+  if (speakIndex < SPEAK_ITEMS.length - 1) {
+    speakIndex++;
+    renderSpeaking();
+  } else {
+    speakIndex = 0;
+    renderSpeaking();
+  }
+}
+
+/* ============================================================
+   WRITING
+   ============================================================ */
+const WRITING_ITEMS = [
+  { words: ['patterns', 'from', 'AI', 'data', 'learns'], answer: 'AI learns patterns from data.' },
+  { words: ['tells', 'A', 'what', 'prompt', 'need', 'the', 'model', 'we'], answer: 'A prompt tells the model what we need.' },
+  { words: ['finds', 'Machine', 'in', 'learning', 'patterns', 'examples'], answer: 'Machine learning finds patterns in examples.' },
+  { words: ['new', 'Generative', 'create', 'can', 'content', 'AI'], answer: 'Generative AI can create new content.' },
+  { words: ['use', 'Humans', 'responsibly', 'should', 'AI'], answer: 'Humans should use AI responsibly.' }
+];
+
+let writeIndex = 0;
+let slotWords = [];
+let bankWords = [];
+
+function renderWriting() {
+  if (writeIndex >= WRITING_ITEMS.length) {
+    $('#slotArea').innerHTML = `<span class="slot-placeholder">${t('writingDone')}</span>`;
+    $('#wordBank').innerHTML = '';
+    $('#writeCounter').textContent = t('writingDone');
+    return;
+  }
+  const item = WRITING_ITEMS[writeIndex];
+  slotWords = [];
+  bankWords = shuffle(item.words);
+
+  $('#writeCounter').textContent = `${writeIndex + 1} / ${WRITING_ITEMS.length + 1}`;
+  $('#writeFeedback').textContent = '';
+  $('#writeFeedback').className = 'feedback';
+  $('#slotArea').className = 'slot-area';
+  renderSlot();
+  renderBank();
+}
+function renderSlot() {
+  const slot = $('#slotArea');
+  slot.innerHTML = '';
+  if (slotWords.length === 0) {
+    slot.innerHTML = `<span class="slot-placeholder">${t('writingEmpty')}</span>`;
+  }
+  slotWords.forEach((w, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'word-tile in-slot';
+    btn.textContent = w;
+    btn.onclick = () => {
+      slotWords.splice(i, 1);
+      bankWords.push(w);
+      renderSlot();
+      renderBank();
+      SFX.type();
+    };
+    slot.appendChild(btn);
+  });
+}
+function renderBank() {
+  const bank = $('#wordBank');
+  bank.innerHTML = '';
+  bankWords.forEach((w, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'word-tile';
+    btn.textContent = w;
+    btn.onclick = () => {
+      slotWords.push(w);
+      bankWords.splice(i, 1);
+      renderSlot();
+      renderBank();
+      SFX.type();
+    };
+    bank.appendChild(btn);
+  });
+}
+function checkWriting() {
+  if (writeIndex >= WRITING_ITEMS.length) return;
+  const item = WRITING_ITEMS[writeIndex];
+  const attempt = slotWords.join(' ');
+  const target = item.answer.replace(/\.$/, '');
+  const fb = $('#writeFeedback');
+  const slot = $('#slotArea');
+
+  if (normalize(attempt) === normalize(target)) {
+    slot.classList.add('correct');
+    fb.textContent = t('writingCorrect');
+    fb.className = 'feedback ok';
+    if (!state.writingDone.has(writeIndex)) {
+      state.writingDone.add(writeIndex);
+      addXP(15);
+      updateAllProgressBars();
+    }
+    SFX.success();
+    setTimeout(() => {
+      writeIndex++;
+      renderWriting();
+      if (writeIndex >= WRITING_ITEMS.length) finalizeWriting();
+    }, 1000);
+  } else {
+    slot.classList.add('wrong');
+    fb.textContent = t('writingWrong');
+    fb.className = 'feedback no';
+    SFX.error();
+    setTimeout(() => slot.classList.remove('wrong'), 800);
+  }
+}
+function resetWriting() {
+  if (writeIndex >= WRITING_ITEMS.length) return;
+  renderWriting();
+}
+function skipWriting() {
+  if (writeIndex >= WRITING_ITEMS.length) return;
+  state.writingDone.add(writeIndex);
+  updateAllProgressBars();
+  writeIndex++;
+  renderWriting();
+  if (writeIndex >= WRITING_ITEMS.length) finalizeWriting();
+}
+function checkFreeWrite() {
+  const txt = $('#freeWrite').value.trim();
+  const fb = $('#freeWriteFeedback');
+  const words = normalize(txt).split(' ').filter(Boolean);
+  if (words.length < 6 || !words.some(w => ['ai', 'data', 'model'].includes(w))) {
+    fb.textContent = t('freeWriteKeepGoing');
+    fb.className = 'feedback info';
+    return;
+  }
+  if (!state.freeWriteDone) {
+    state.freeWriteDone = true;
+    addXP(20);
+    fb.textContent = t('freeWriteGood');
+    fb.className = 'feedback ok';
+    SFX.chime();
+    updateAllProgressBars();
+    finalizeWriting();
+  } else {
+    fb.textContent = t('freeWriteLooksGood');
+    fb.className = 'feedback ok';
+  }
+}
+function finalizeWriting() {
+  if (isModuleDone('writing') && !state.writingDoneMarked) {
+    state.writingDoneMarked = true;
+    markModuleDone('writing');
+  }
+}
+
+/* ============================================================
+   CROSSWORD
+   ============================================================ */
+const CW_WORDS = [
+ ['ALGORITHM',0,6,1,'A set of clear steps used to solve a problem','مجموعة خطوات واضحة لحل مشكلة'],
+ ['PATTERN',0,4,1,'A repeated feature that AI finds in data','سمة متكررة يكتشفها الذكاء الاصطناعي في البيانات'],
+ ['MODEL',0,8,1,'A trained system that processes new information','نظام مدرّب يعالج معلومات جديدة'],
+ ['PROMPT',1,0,1,'An instruction you give to an AI tool','تعليمة تقدمها لأداة ذكاء اصطناعي'],
+ ['ROBOT',2,0,0,'A machine that can carry out tasks automatically','آلة تنفذ المهام تلقائياً'],
+ ['NEURAL',4,3,0,'A ___ network is inspired by the brain','الشبكة ___ مستوحاة من الدماغ'],
+ ['DATA',5,2,1,'Examples and facts used to train a system','أمثلة وحقائق تُستخدم لتدريب النظام'],
+ ['TRAIN',6,0,0,'To teach a model using examples (verb)','تعليم النموذج بالأمثلة (فعل)'],
+ ['BIAS',8,0,0,'An unfair preference that can affect AI results','ميل غير عادل قد يؤثر في النتائج']
+].map(([answer,row,col,down,clueEn,clueAr])=>({answer,row,col,down,clueEn,clueAr,
+  keys:[...answer].map((_,i)=>`${row+(down?i:0)},${col+(down?0:i)}`)}));
+const cwSol = {};
+CW_WORDS.forEach(w=>w.keys.forEach((k,i)=>cwSol[k]=w.answer[i]));
+const cwStarts = [...new Set(CW_WORDS.map(w=>w.keys[0]))].sort((a,b)=>{const[x,y]=a.split(','),[p,q]=b.split(',');return x-p||y-q;});
+CW_WORDS.forEach(w=>w.num=cwStarts.indexOf(w.keys[0])+1);
+CW_WORDS.sort((a,b)=>a.down-b.down||a.num-b.num);
+let cwWord = CW_WORDS[0], cwCur = cwWord.keys[0], cwBad = new Set(), cwArm = 0;
+const cwFilled = w => w.keys.every(k=>state.cwLetters[k]===w.answer[w.keys.indexOf(k)]);
+const cwClue = w => state.lang==='ar'?w.clueAr:w.clueEn;
+const cwDir = w => t(w.down?'cwDown':'cwAcross');
+function cwMsg(msg,type='info'){const f=$('#cwFeedback');f.textContent=msg;f.className='feedback '+type;}
+
+function renderCrossword(){
+  const grid=$('#cwGrid'); grid.innerHTML='';
+  for(let r=0;r<9;r++) for(let c=0;c<9;c++){
+    const k=`${r},${c}`, el=document.createElement(cwSol[k]?'button':'span');
+    if(cwSol[k]){el.type='button';el.className='xw-cell';el.dataset.k=k;el.onclick=()=>cwSelect(k);}
+    grid.appendChild(el);
+  }
+  const clues=$('#cwClues'); clues.innerHTML='';
+  [0,1].forEach(d=>{
+    const box=document.createElement('div'); box.innerHTML=`<h4>${t(d?'cwDown':'cwAcross')}</h4>`;
+    CW_WORDS.filter(w=>w.down===d).forEach(w=>{
+      const b=document.createElement('button'); b.className='xw-clue'; b.dataset.a=w.answer;
+      b.innerHTML=`<b>${w.num}</b><span>${cwClue(w)}</span><i></i>`;
+      b.onclick=()=>{cwPick(w);$('#xwBoard').scrollIntoView({behavior:'smooth'});};
+      box.appendChild(b);
+    });
+    clues.appendChild(box);
+  });
+  paintCw();
+}
+function paintCw(){
+  $$('.xw-cell').forEach(el=>{
+    const k=el.dataset.k, v=state.cwLetters[k]||'';
+    const ws=CW_WORDS.filter(w=>w.keys.includes(k)), start=CW_WORDS.find(w=>w.keys[0]===k);
+    el.innerHTML=(start?`<small>${start.num}</small>`:'')+v;
+    el.classList.toggle('word',cwWord.keys.includes(k));
+    el.classList.toggle('ok',ws.some(cwFilled));
+    el.classList.toggle('bad',cwBad.has(k));
+    el.classList.toggle('cur',k===cwCur);
+    el.tabIndex=k===cwCur?0:-1;
+    el.setAttribute('aria-label',`${cwDir(cwWord)} ${k} ${v}`);
+  });
+  $$('.xw-clue').forEach(b=>{
+    const w=CW_WORDS.find(x=>x.answer===b.dataset.a), ok=cwFilled(w);
+    b.classList.toggle('on',w===cwWord); b.classList.toggle('ok',ok);
+    b.querySelector('i').textContent=ok?'✓':w.answer.length;
+  });
+  $('#xwActive').innerHTML=`<b>${cwWord.num} · ${cwDir(cwWord)} · ${cwWord.answer.length} ${t('cwLen')}</b>${cwClue(cwWord)}`;
+  $('#xwCount').textContent=tFormat('cwSolvedCount',{n:CW_WORDS.filter(cwFilled).length,total:CW_WORDS.length});
+}
+function cwSelect(k){
+  const ws=CW_WORDS.filter(w=>w.keys.includes(k));
+  if(k===cwCur&&ws.length>1) cwWord=ws.find(w=>w!==cwWord);
+  else if(!ws.includes(cwWord)) cwWord=ws[0];
+  cwCur=k; paintCw();
+}
+function cwPick(w){cwWord=w;cwCur=w.keys.find((k,i)=>state.cwLetters[k]!==w.answer[i])||w.keys[0];paintCw();}
+function cwStep(n){cwPick(CW_WORDS[(CW_WORDS.indexOf(cwWord)+n+CW_WORDS.length)%CW_WORDS.length]);}
+function cwLocked(k){return CW_WORDS.some(w=>w.keys.includes(k)&&cwFilled(w));}
+function cwType(ch){
+  let i=cwWord.keys.indexOf(cwCur);
+  cwBad.clear();
+  if(ch==='⌫'){
+    if((!state.cwLetters[cwCur]||cwLocked(cwCur))&&i>0) cwCur=cwWord.keys[--i];
+    if(!cwLocked(cwCur)) delete state.cwLetters[cwCur];
+  } else {
+    if(!cwLocked(cwCur)) state.cwLetters[cwCur]=ch;
+    if(i<cwWord.keys.length-1) cwCur=cwWord.keys[i+1];
+    SFX.type();
+  }
+  cwAfter();
+}
+function cwAfter(){
+  let fresh=0;
+  CW_WORDS.forEach(w=>{
+    if(cwFilled(w)&&!state.cwDone.has(w.answer)&&!w.keys.some(k=>state.cwRev.has(k)&&w.keys.every(x=>state.cwRev.has(x)))){
+      state.cwDone.add(w.answer); addXP(5); fresh++;
+    }
+  });
+  const full=cwWord.keys.every(k=>state.cwLetters[k]);
+  if(full&&!cwFilled(cwWord)) cwMsg(t('cwTryAgain'),'no');
+  else if(fresh){cwMsg(t('correct'),'ok');SFX.success();}
+  else cwMsg('');
+  if(state.cwDone.size===CW_WORDS.length&&!state.cwSolved){
+    markModuleDone('crossword'); cwMsg(t('cwPerfect'),'ok'); SFX.celebrate();
+  } else if(fresh&&cwFilled(cwWord)){
+    const next=CW_WORDS.find(w=>!cwFilled(w)); if(next){cwPick(next);}
+  }
+  paintCw(); updateAllProgressBars();
+}
+function checkCrossword(){
+  cwBad=new Set(Object.keys(state.cwLetters).filter(k=>state.cwLetters[k]!==cwSol[k]));
+  paintCw();
+  cwMsg(cwBad.size?tFormat('cwWrongN',{n:cwBad.size}):t('cwNoErrors'),cwBad.size?'no':'ok');
+}
+function hintLetter(){
+  const k=state.cwLetters[cwCur]!==cwSol[cwCur]?cwCur:cwWord.keys.find(x=>state.cwLetters[x]!==cwSol[x]);
+  if(!k) return;
+  state.cwRev.add(k); state.cwLetters[k]=cwSol[k]; cwCur=k; cwBad.delete(k); cwAfter();
+}
+function revealCrossword(){
+  const btn=$('#xwReveal');
+  if(!cwArm){btn.textContent=t('cwConfirm');cwArm=setTimeout(()=>{cwArm=0;btn.textContent=t('cwReveal');},3000);return;}
+  clearTimeout(cwArm);cwArm=0;btn.textContent=t('cwReveal');
+  CW_WORDS.filter(w=>!state.cwDone.has(w.answer)).forEach(w=>w.keys.forEach(k=>state.cwRev.add(k)));
+  Object.assign(state.cwLetters,cwSol);
+  cwBad.clear(); paintCw(); updateAllProgressBars(); cwMsg(t('cwRevealed'));
+}
+function resetCrossword(){
+  state.cwLetters={}; state.cwRev.clear(); cwBad.clear(); cwMsg(''); cwPick(CW_WORDS[0]); updateAllProgressBars();
+}
+['QWERTYUIOP','ASDFGHJKL','ZXCVBNM⌫'].forEach(row=>{
+  const d=document.createElement('div');
+  [...row].forEach(ch=>{const b=document.createElement('button');b.type='button';b.textContent=ch;
+    if(ch==='⌫'){b.className='wide';b.setAttribute('aria-label','Backspace');}
+    b.onclick=()=>cwType(ch);d.appendChild(b);});
+  $('#xwKeys').appendChild(d);
+});
+$('#xwPrev').onclick=()=>cwStep(-1);
+$('#xwNext').onclick=()=>cwStep(1);
+$('#xwSay').onclick=()=>speakWord(cwWord.clueEn.replace('___','blank'));
+$('#xwBoard').addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey) return;
+  const m=/^Key([A-Z])$/.exec(e.code), arrows={ArrowUp:[-1,0],ArrowDown:[1,0],ArrowLeft:[0,-1],ArrowRight:[0,1]};
+  if(m||/^[a-z]$/i.test(e.key)) cwType(m?m[1]:e.key.toUpperCase());
+  else if(e.key==='Backspace') cwType('⌫');
+  else if(arrows[e.key]){
+    let[r,c]=cwCur.split(',').map(Number);const[dr,dc]=arrows[e.key];
+    do{r+=dr;c+=dc;}while(r>=0&&r<9&&c>=0&&c<9&&!cwSol[`${r},${c}`]);
+    if(cwSol[`${r},${c}`]) cwSelect(`${r},${c}`);
+  } else return;
+  e.preventDefault(); $('.xw-cell.cur').focus({preventScroll:true});
+});
+
+/* ===== Persistence ===== */
+const SAVE_SETS=['vocabMatched','speakingDone','writingDone','cwDone','cwRev'];
+function saveProgress(){
+  const o={...state}; SAVE_SETS.forEach(k=>o[k]=[...state[k]]);
+  delete o.lang; delete o.theme; delete o.sound;
+  storage.set('ai_lesson_progress_v2',JSON.stringify(o));
+}
+function loadProgress(){
+  try{
+    const o=JSON.parse(storage.get('ai_lesson_progress_v2'));
+    if(!o) return;
+    SAVE_SETS.forEach(k=>o[k]=new Set(o[k]||[])); Object.assign(state,o);
+    while(writeIndex<WRITING_ITEMS.length&&state.writingDone.has(writeIndex)) writeIndex++;
+  }catch(_){}
+}
+
+/* ============================================================
+   CERTIFICATE
+   ============================================================ */
+function showCertificate() {
+  $('#certName').textContent = state.xp >= 5 ? (state.lang === 'ar' ? 'طالب' : 'Student') : (state.lang === 'ar' ? 'طالب' : 'Student');
+  $('#certXP').textContent = state.xp;
+  let done = 0;
+  MODULE_KEYS.forEach(k => { if (isModuleDone(k)) done++; });
+  $('#certModules').textContent = done + '/6';
+  $('#certPct').textContent = overallProgress() + '%';
+  $('#certModal').classList.add('open');
+  if (done === 6) confetti(120);
+}
+function closeCertificate() {
+  $('#certModal').classList.remove('open');
+}
+$('#certModal').addEventListener('click', (e) => {
+  if (e.target.id === 'certModal') closeCertificate();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') { closeCertificate(); closeWordPopover(); }
+});
+
+/* ============================================================
+   TOGGLES
+   ============================================================ */
+function toggleLang() {
+  state.lang = state.lang === 'en' ? 'ar' : 'en';
+  document.documentElement.lang = state.lang;
+  document.documentElement.dir = state.lang === 'ar' ? 'rtl' : 'ltr';
+  storage.set('cm_lang', state.lang);
+  $('#langBtn').textContent = state.lang === 'en' ? 'AR' : 'EN';
+  applyTranslations();
+  renderVocab();
+  renderReading();
+  renderReadingQuestions();
+  renderListening();
+  renderSpeaking();
+  renderWriting();
+  renderCrossword();
+  // Re-render match if visible
+  if ($('#matchContainer').style.display !== 'none') renderMatch();
+  updateXPDisplay();
+}
+
+function applyTranslations() {
+  $$('[data-i18n]').forEach(el => {
+    el.textContent = t(el.dataset.i18n);
+  });
+  $$('[data-i18n-ph]').forEach(el => {
+    el.placeholder = t(el.dataset.i18nPh);
+  });
+  // Update free write placeholder
+  const fw = $('#freeWrite');
+  if (fw) fw.placeholder = t('freeWritePlaceholder');
+}
+
+function toggleTheme() {
+  state.theme = state.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', state.theme);
+  storage.set('ai_lesson_theme', state.theme);
+  $('#themeBtn').innerHTML = IC(state.theme === 'dark' ? 'moon' : 'sun');
+}
+
+function toggleSound() {
+  state.sound = !state.sound;
+  const btn = $('#soundBtn');
+  if (state.sound) {
+    btn.innerHTML = IC('sound');
+    btn.classList.add('sound-on');
+    btn.classList.remove('sound-off');
+    SFX.click();
+  } else {
+    btn.innerHTML = IC('mute');
+    btn.classList.add('sound-off');
+    btn.classList.remove('sound-on');
+    TTS.stop();
+  }
+}
+
+/* ============================================================
+   NAV / SCROLL
+   ============================================================ */
+function scrollToSection(id) { go(id); return;
+  const el = document.getElementById(id);
+  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+document.querySelectorAll('.nav-link').forEach(link => {
+  link.addEventListener('click', function(e) {
+    e.preventDefault();
+    SFX.click();
+    const id = this.getAttribute('href').substring(1);
+    scrollToSection(id);
+    document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('nav-active'));
+    this.classList.add('nav-active');
+  });
+});
+window.addEventListener('scroll', () => {
+  const sections = document.querySelectorAll('section.section, .hero');
+  const navLinks = document.querySelectorAll('.nav-link');
+  let currentId = 'hero';
+  sections.forEach(sec => {
+    const rect = sec.getBoundingClientRect();
+    if (rect.top <= 140) currentId = sec.id || 'hero';
+  });
+  navLinks.forEach(link => {
+    link.classList.remove('nav-active');
+    if (link.getAttribute('href') === '#' + currentId) link.classList.add('nav-active');
+  });
+});
+
+window.addEventListener('scroll',()=>{
+  const max=document.documentElement.scrollHeight-innerHeight;
+  $('#scrollLine').style.transform=`scaleX(${max>0?scrollY/max:0})`;
+  $('#toTop').classList.toggle('show',scrollY>700);
+  const a=$('.nav-link.nav-active'), box=$('.nav-links');
+  if(a&&box){const x=a.getBoundingClientRect(),y=box.getBoundingClientRect();
+    if(x.left<y.left||x.right>y.right) box.scrollLeft+=x.left-y.left-(y.width-x.width)/2;}
+},{passive:true});
+$('#toTop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+
+/* Hero burst click */
+const heroBurst = $('#heroBurst');
+if (heroBurst) {
+  heroBurst.addEventListener('click', () => {
+    SFX.celebrate();
+    confetti(60);
+    speakWord('Artificial Intelligence');
+  });
+}
+
+/* Global ripple */
+document.addEventListener('click', (e) => {
+  
+});
+
+/* ============================================================
+   INIT
+   ============================================================ */
+function init() {
+  $('#soundBtn').innerHTML = IC('sound');
+  loadProgress();
+  // Theme
+  const savedTheme = storage.get('ai_lesson_theme');
+  state.theme = savedTheme === 'dark' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', state.theme);
+  $('#themeBtn').innerHTML = IC(state.theme === 'dark' ? 'moon' : 'sun');
+
+  // Language
+  const savedLang = storage.get('cm_lang');
+  state.lang = savedLang === 'ar' ? 'ar' : 'en';
+  document.documentElement.lang = state.lang;
+  document.documentElement.dir = state.lang === 'ar' ? 'rtl' : 'ltr';
+  $('#langBtn').textContent = state.lang === 'en' ? 'AR' : 'EN';
+
+  // Sound
+  $('#soundBtn').classList.add('sound-on');
+
+  // Apply translations + render
+  applyTranslations();
+  renderVocab();
+  renderReading();
+  renderReadingQuestions();
+  renderListening();
+  renderSpeaking();
+  renderWriting();
+  renderCrossword();
+  updateXPDisplay();
+
+  // Wire up toggles
+  $('#langBtn').addEventListener('click', toggleLang);
+  $('#themeBtn').addEventListener('click', toggleTheme);
+  $('#soundBtn').addEventListener('click', toggleSound);
+
+  // Log credit
+  console.log('%cAMR AL-MUKARDI · عمرو المكردي ', 'color:#ffd700;font-size:20px;font-weight:bold;text-shadow:0 0 15px gold;');
+  console.log('%cAI English Lab · English for Artificial Intelligence', 'color:#8fdee8;font-size:14px;');
+}
+
+document.addEventListener('DOMContentLoaded', init);
+const NEW=`able|adj|ˈeɪbl|having the power to do something|قادر|She is able to code.
+about|prep|əˈbaʊt|on the subject of|حول|A book about robots.
+after|prep|ˈɑːftə|later than|بعد|Rest after class.
+already|adv|ɔːlˈredi|before now|بالفعل|I have already finished.
+apps|n|æps|programs on a phone or computer|تطبيقات|I use two map apps.
+as|prep|æz|in the way or role of|كـ / مثل|Use it as a guide.
+be|v|biː|to exist or have a quality|يكون|Be careful.
+can|modal|kæn|to be able to|يستطيع|Robots can walk.
+confident-sounding|adj|ˈkɒnfɪdənt ˌsaʊndɪŋ|seeming sure, even if wrong|يبدو واثقاً|A confident-sounding answer.
+create|v|kriˈeɪt|to make something new|يُنشئ|AI can create images.
+during|prep|ˈdjʊərɪŋ|while something is happening|أثناء|No phones during class.
+easier|adj|ˈiːziə|less difficult|أسهل|This task is easier.
+has|v|hæz|owns or contains|لديه|It has a screen.
+how|adv|haʊ|in what way|كيف|How does it work?
+images|n|ˈɪmɪdʒɪz|pictures|صور|AI reads images.
+its|det|ɪts|belonging to it|خاصته|The robot moved its arm.
+language|n|ˈlæŋɡwɪdʒ|words people use to communicate|لغة|English is a language.
+learns|v|lɜːnz|gets knowledge or skill|يتعلّم|A model learns patterns.
+make|v|meɪk|to produce or cause|يصنع / يجعل|Make a plan.
+makes|v|meɪks|causes or produces|يجعل|It makes work faster.
+many|det|ˈmeni|a large number of|كثير|Many people use AI.
+may|modal|meɪ|might possibly|قد|It may rain.
+not|adv|nɒt|used to make a negative|ليس / لا|It is not true.
+or|conj|ɔː|used to show a choice|أو|Tea or coffee?
+perform|v|pəˈfɔːm|to do a task|يؤدي|Robots perform tasks.
+produce|v|prəˈdjuːs|to make or create|يُنتج|Tools produce text.
+should|modal|ʃʊd|used to give advice|ينبغي|You should check it.
+so|conj|səʊ|with the result that|لذلك / لكي|Save it so you can read it.
+such|det|sʌtʃ|of that kind (such as: for example)|مثل|Tools such as maps.
+system|n|ˈsɪstəm|parts working together|نظام|A computer system.
+task|n|tɑːsk|a piece of work|مهمة|A simple task.
+text|n|tekst|written words|نص|Read the text.
+tools|n|tuːlz|things that help you do work|أدوات|Online tools.
+understand|v|ˌʌndəˈstænd|to know the meaning|يفهم|I understand you.
+useful|adj|ˈjuːsfl|helpful|مفيد|A useful app.
+what|pron|wɒt|the thing that|ما / الذي|Use what you know.
+with|prep|wɪð|using or together|مع / بـ|Write with a pen.
+`;
+const IPA=Object.fromEntries(`a ə,adjust əˈdʒʌst,ai ˌeɪ ˈaɪ,algorithm ˈælɡərɪðəm,always ˈɔːlweɪz,an ən,and ænd,artificial ˌɑːtɪˈfɪʃl,audio ˈɔːdiəʊ,bias ˈbaɪəs,but bʌt,called kɔːld,check tʃek,clear klɪə,code kəʊd,computer kəmˈpjuːtə,contain kənˈteɪn,content ˈkɒntent,correct kəˈrekt,customer ˈkʌstəmə,data ˈdeɪtə,develops dɪˈveləps,examples ɪɡˈzɑːmplz,false fɔːls,field fiːld,generative ˈdʒenərətɪv,guides ɡaɪdz,hallucination həˌluːsɪˈneɪʃn,helps helps,hospitals ˈhɒspɪtlz,important ɪmˈpɔːtnt,in ɪn,including ɪnˈkluːdɪŋ,information ˌɪnfəˈmeɪʃn,instruction ɪnˈstrʌkʃn,intelligence ɪnˈtelɪdʒəns,internal ɪnˈtɜːnl,invented ɪnˈventɪd,is ɪz,it ɪt,learn lɜːn,learned lɜːnd,learning ˈlɜːnɪŋ,machine məˈʃiːn,making ˈmeɪkɪŋ,model ˈmɒdl,navigation ˌnævɪˈɡeɪʃn,new njuː,of əv,patterns ˈpætnz,people ˈpiːpl,person ˈpɜːsn,prediction prɪˈdɪkʃn,predictions prɪˈdɪkʃnz,private ˈpraɪvət,prompt prɒmpt,protect prəˈtekt,recognise ˈrekəɡnaɪz,recognising ˈrekəɡnaɪzɪŋ,request rɪˈkwest,responsibly rɪˈspɒnsəbli,results rɪˈzʌlts,science ˈsaɪəns,services ˈsɜːvɪsɪz,settings ˈsetɪŋz,studies ˈstʌdiz,systems ˈsɪstəmz,tasks tɑːsks,that ðæt,the ðə,through θruː,to tuː,tool tuːl,training ˈtreɪnɪŋ,translation trænzˈleɪʃn,understanding ˌʌndəˈstændɪŋ,use juːz,used juːzd,usually ˈjuːʒuəli,works wɜːks`.split(",").map(x=>{const i=x.indexOf(" ");return[x.slice(0,i),x.slice(i+1)]}));
+
+/* ===== v3 ===== */
+Object.assign(T.en,{lDef:'Definition',lEx:'Example',lType:'Part of speech',lIpa:'Pronunciation',tabPuzzle:'Puzzle',tapWord:'Tap any underlined word to explore it.',checkAll:'Check answers',retry:'Try the wrong ones again',right:'✓ Correct',wrongA:'✗ Correct answer: ',score:'Score: ',
+freeWriteDesc:'Write a paragraph about how AI helps you: at least 40 words and 3 sentences, using AI, data or model.',freeWriteKeepGoing:'Keep going: at least 40 words, 3 full sentences, and AI, data or model.'});
+Object.assign(T.ar,{lDef:'التعريف',lEx:'المثال',lType:'نوع الكلمة',lIpa:'الرموز الصوتية',tabPuzzle:'التحدي',tapWord:'اضغط على أي كلمة تحتها خط لاستكشافها.',checkAll:'تحقق من الإجابات',retry:'أعد محاولة الخاطئة',right:'✓ إجابة صحيحة',wrongA:'✗ الإجابة الصحيحة: ',score:'النتيجة: ',
+freeWriteDesc:'اكتب فقرة عن كيف يساعدك الذكاء الاصطناعي: 40 كلمة و3 جمل على الأقل، واستخدم AI أو data أو model.',freeWriteKeepGoing:'واصل: 40 كلمة على الأقل و3 جمل كاملة مع AI أو data أو model.'});
+const EXAMPLE_P='Example:\nI use AI almost every day. It helps me translate new words and understand difficult texts. Many AI tools learn from large amounts of data, so they can recognise patterns and make predictions. However, the answers are not always correct. I check important information and protect my private details.';
+T.en.freeWritePlaceholder=T.ar.freeWritePlaceholder=EXAMPLE_P;
+checkFreeWrite=function(){
+  const v=$('#freeWrite').value.trim(),fb=$('#freeWriteFeedback'),w=normalize(v).split(' ').filter(Boolean);
+  const n=v.split(/[.!?]+/).filter(x=>x.trim().split(/\s+/).length>2).length;
+  const ok=w.length>=40&&n>=3&&w.some(x=>['ai','data','model'].includes(x));
+  fb.className='feedback '+(ok?'ok':'info');
+  fb.textContent=`${w.length}/40 · ${ok?t('freeWriteGood'):t('freeWriteKeepGoing')}`;
+  if(ok&&!state.freeWriteDone){state.freeWriteDone=true;addXP(20);SFX.chime();updateAllProgressBars();finalizeWriting();}
+};
+/* words */
+NEW.trim().split('\n').forEach(l=>{const[k,pos,ipa,def,defAr,ex]=l.split('|');WORD_DICT[k]={pos,def,defAr,ex};IPA[k]=ipa;});
+const POS={n:'Noun · اسم',v:'Verb · فعل',adj:'Adjective · صفة',adv:'Adverb · ظرف',prep:'Preposition · حرف جر',conj:'Conjunction · أداة ربط',det:'Determiner · محدِّد',pron:'Pronoun · ضمير',modal:'Modal verb · فعل ناقص',art:'Article · أداة'};
+showWordPopover=function(word){
+  const k=word.toLowerCase(),e=WORD_DICT[k]||{},ar=state.lang==='ar',pos=(e.pos||'').split(/[.\s\/]/)[0];
+  $('#wpWord').textContent=word; activeWord=word;
+  $('#wpPos').textContent=''; $('#wpDefAr').textContent='';
+  const row=(l,v,c='')=>`<div class="wp-row"><span class="lbl">${t(l)}</span><span ${c}>${v}</span></div>`;
+  $('#wpDef').innerHTML=row('lType',POS[pos]||e.pos||'')+row('lIpa','/'+IPA[k]+'/','dir="ltr"')+row('lDef',(e.def||'')+'<br>'+(e.defAr||''),'dir="auto"');
+  $('#wpEx').innerHTML=row('lEx',(e.ex||'')+(ar&&e.exAr?'<br>'+e.exAr:''),'dir="auto"');
+  const pop=$('#wordPopover'); pop.style.visibility=''; pop.classList.add('open');
+};
+const oldReading=renderReading;
+renderReading=function(){
+  oldReading();
+  const h=$('.passage-title');
+  if(h){h.innerHTML='How Artificial Intelligence Learns'.split(' ').map(w=>`<span class="word-click">${w}</span>`).join(' ');h.dir='ltr';
+    h.querySelectorAll('span').forEach(x=>x.onclick=e=>{e.stopPropagation();showWordPopover(x.textContent);});}
+};
+/* quizzes: choose everything, then check */
+const QUIZ={reading:{wrap:'#readingQuestions',items:()=>READING_QS,saved:'readingAnswers',done:'readingDone',draft:{},res:null},
+ listening:{wrap:'#listeningItems',items:()=>LISTENING_ITEMS,saved:'listeningAnswers',done:'listeningDone',draft:{},res:null}};
+function pick(k,i,sel,btns){const q=QUIZ[k];if(q.res||state[q.saved][i])return;q.draft[i]=sel;btns.forEach((b,j)=>b.classList.toggle('selected',j===sel));SFX.click();bar(k);}
+answerReading=(i,sel,btns)=>pick('reading',i,sel,btns);
+answerListening=(i,sel,btns)=>pick('listening',i,sel,btns);
+function paint(k){
+  const q=QUIZ[k];
+  [...$(q.wrap).children].forEach((card,i)=>{
+    const b=card.querySelectorAll('.option'),it=q.items()[i],saved=state[q.saved][i];
+    b.forEach(x=>x.disabled=!!(saved||q.res));
+    if(!saved&&q.draft[i]!==undefined) b[q.draft[i]].classList.add(q.res?'wrong':'selected');
+    if(q.res){b[it.correct].classList.add('correct');
+      const ok=!!saved,f=document.createElement('p');f.className='feedback '+(ok?'ok':'no');
+      f.textContent=ok?t('right'):t('wrongA')+(state.lang==='ar'?it.optsAr:it.optsEn)[it.correct];card.appendChild(f);}
+  });
+  bar(k);
+}
+function bar(k){
+  const q=QUIZ[k],n=q.items().length,got=Object.keys(state[q.saved]).length;
+  let el=$('#bar-'+k);
+  if(!el){el=document.createElement('div');el.id='bar-'+k;el.className='quiz-bar';$(q.wrap).after(el);}
+  const answered=q.items().filter((_,i)=>state[q.saved][i]||q.draft[i]!==undefined).length;
+  el.innerHTML=`<b>${q.res||got===n?t('score')+got+'/'+n:answered+'/'+n}</b>`;
+  if(got===n) return;
+  const b=document.createElement('button');b.className='btn-primary';b.textContent=t(q.res?'retry':'checkAll');
+  b.disabled=!q.res&&answered<n;
+  b.onclick=()=>q.res?retry(k):check(k);el.appendChild(b);
+}
+function rerender(k){k==='reading'?renderReadingQuestions():renderListening();}
+function retry(k){QUIZ[k].res=null;QUIZ[k].draft={};rerender(k);}
+function check(k){
+  const q=QUIZ[k];
+  q.items().forEach((it,i)=>{if(!state[q.saved][i]&&q.draft[i]===it.correct){state[q.saved][i]={selected:it.correct,correct:true};addXP(10);}});
+  q.res=true;rerender(k);updateAllProgressBars();
+  if(isModuleDone(k)&&!state[q.done]){state[q.done]=true;markModuleDone(k);}
+}
+const oldRQ=renderReadingQuestions,oldL=renderListening;
+renderReadingQuestions=function(){oldRQ();paint('reading');};
+renderListening=function(){oldL();paint('listening');};
+
+/* certificate name */
+function setName(){
+  const v=$('#nameInput').value.trim();
+  $('#certName').textContent=v||'……………';
+  $('#printBtn').disabled=!v;
+  storage.set('cert_name',v);
+}
+$('#nameInput').addEventListener('input',setName);
+const oldCert=showCertificate;
+showCertificate=function(){
+  oldCert();
+  $('#nameInput').value=storage.get('cert_name')||'';
+  $('#certDate').textContent=new Date().toLocaleDateString(state.lang==='ar'?'ar':'en-GB',{dateStyle:'long'});
+  setName();
+};
+</script></body></html>
